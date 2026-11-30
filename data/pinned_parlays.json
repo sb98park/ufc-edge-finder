@@ -1,54 +1,54 @@
 {
  "UFC Fight Night: Adesanya vs Magomedov": {
   "bankroll": {
-   "pinned_at": "2026-11-23T05:27:40+00:00",
+   "pinned_at": "2026-11-30T19:07:44+00:00",
    "identities": [
-    "[\"Levan Chokheli|Islam Dulatov\", [{\"fighter\": \"Islam Dulatov\", \"kind\": \"winner\"}]]",
-    "[\"Magomed Tuchalov|Ion Cutelaba\", [{\"fighter\": \"Magomed Tuchalov\", \"kind\": \"winner\"}]]"
+    "[\"Israel Adesanya|Shara Magomedov\", [{\"fighter\": \"Israel Adesanya\", \"kind\": \"winner\"}]]",
+    "[\"Serghei Spivac|Mario Pinto\", [{\"fighter\": \"Mario Pinto\", \"kind\": \"winner\"}]]"
    ],
    "snapshot": {
     "legs": [
      {
-      "label": "Islam Dulatov ML",
-      "odds_display": "-200",
+      "label": "Israel Adesanya ML",
+      "odds_display": "-166",
       "is_model": false,
-      "decimal_odds": 1.5,
-      "fight_key": "Levan Chokheli|Islam Dulatov",
+      "decimal_odds": 1.60241,
+      "fight_key": "Israel Adesanya|Shara Magomedov",
       "conditions": [
        {
         "kind": "winner",
-        "fighter": "Islam Dulatov"
+        "fighter": "Israel Adesanya"
        }
       ],
-      "source": "BetMGM"
+      "source": "DraftKings"
      },
      {
-      "label": "Magomed Tuchalov ML",
-      "odds_display": "-185",
+      "label": "Mario Pinto ML",
+      "odds_display": "-325",
       "is_model": false,
-      "decimal_odds": 1.540541,
-      "fight_key": "Magomed Tuchalov|Ion Cutelaba",
+      "decimal_odds": 1.307692,
+      "fight_key": "Serghei Spivac|Mario Pinto",
       "conditions": [
        {
         "kind": "winner",
-        "fighter": "Magomed Tuchalov"
+        "fighter": "Mario Pinto"
        }
       ],
-      "source": "BetMGM"
+      "source": "DraftKings"
      }
     ],
     "has_model_legs": false,
     "fight_ids": [
-     "card_3",
-     "card_5"
+     "card_0",
+     "card_13"
     ],
-    "slip_id": "47cf6e67a33d",
-    "combined_decimal": 2.310811,
-    "combined_american": 131,
-    "combined_american_display": "+131",
-    "combined_prob": 0.3892,
-    "combined_prob_raw": 0.3976,
-    "venue": "BetMGM"
+    "slip_id": "3843f787bbdd",
+    "combined_decimal": 2.095459,
+    "combined_american": 110,
+    "combined_american_display": "+110",
+    "combined_prob": 0.4536,
+    "combined_prob_raw": 0.4105,
+    "venue": "DraftKings"
    }
   }
  },
