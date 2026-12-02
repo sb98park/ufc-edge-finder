@@ -1,37 +1,37 @@
 {
  "UFC Fight Night: Adesanya vs Magomedov": {
   "bankroll": {
-   "pinned_at": "2026-11-30T19:07:44+00:00",
+   "pinned_at": "2026-12-02T23:02:26+00:00",
    "identities": [
-    "[\"Israel Adesanya|Shara Magomedov\", [{\"fighter\": \"Israel Adesanya\", \"kind\": \"winner\"}]]",
-    "[\"Serghei Spivac|Mario Pinto\", [{\"fighter\": \"Mario Pinto\", \"kind\": \"winner\"}]]"
+    "[\"Abdul Hussein|Hecher Sosa\", [{\"fighter\": \"Abdul Hussein\", \"kind\": \"winner\"}]]",
+    "[\"Pavel Andrusca|Mehemmedeli Osmanli\", [{\"fighter\": \"Pavel Andrusca\", \"kind\": \"winner\"}]]"
    ],
    "snapshot": {
     "legs": [
      {
-      "label": "Israel Adesanya ML",
-      "odds_display": "-166",
+      "label": "Abdul Hussein ML",
+      "odds_display": "-185",
       "is_model": false,
-      "decimal_odds": 1.60241,
-      "fight_key": "Israel Adesanya|Shara Magomedov",
+      "decimal_odds": 1.540541,
+      "fight_key": "Abdul Hussein|Hecher Sosa",
       "conditions": [
        {
         "kind": "winner",
-        "fighter": "Israel Adesanya"
+        "fighter": "Abdul Hussein"
        }
       ],
       "source": "DraftKings"
      },
      {
-      "label": "Mario Pinto ML",
-      "odds_display": "-325",
+      "label": "Pavel Andrusca ML",
+      "odds_display": "-135",
       "is_model": false,
-      "decimal_odds": 1.307692,
-      "fight_key": "Serghei Spivac|Mario Pinto",
+      "decimal_odds": 1.740741,
+      "fight_key": "Pavel Andrusca|Mehemmedeli Osmanli",
       "conditions": [
        {
         "kind": "winner",
-        "fighter": "Mario Pinto"
+        "fighter": "Pavel Andrusca"
        }
       ],
       "source": "DraftKings"
@@ -39,15 +39,15 @@
     ],
     "has_model_legs": false,
     "fight_ids": [
-     "card_0",
-     "card_13"
+     "card_7",
+     "card_11"
     ],
-    "slip_id": "3843f787bbdd",
-    "combined_decimal": 2.095459,
-    "combined_american": 110,
-    "combined_american_display": "+110",
-    "combined_prob": 0.453,
-    "combined_prob_raw": 0.4105,
+    "slip_id": "55a07c46e601",
+    "combined_decimal": 2.681682,
+    "combined_american": 168,
+    "combined_american_display": "+168",
+    "combined_prob": 0.3325,
+    "combined_prob_raw": 0.3189,
     "venue": "DraftKings"
    }
   }
