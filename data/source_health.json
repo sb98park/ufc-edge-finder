@@ -1,8 +1,8 @@
 {
-  "at": "2026-12-02T19:38:49+00:00",
+  "at": "2026-12-02T20:14:31+00:00",
   "card_data_coverage": {
     "carded_fighters": 54,
-    "checked_at": "2026-12-02T19:35:57+00:00",
+    "checked_at": "2026-12-02T20:10:59+00:00",
     "counts": {
       "physicals": 1
     },
@@ -31,30 +31,30 @@
   },
   "edges_two_way": {
     "best_book": {
-      "BetMGM": 8,
-      "DraftKings": 47,
-      "FanDuel": 19,
-      "Polymarket": 66
+      "BetMGM": 7,
+      "DraftKings": 46,
+      "FanDuel": 21,
+      "Polymarket": 68
     },
     "books_quoting": {
-      "1.0": 92,
+      "1.0": 94,
       "2.0": 30,
       "3.0": 18
     },
-    "n": 140
+    "n": 142
   },
   "moneyline": {
     "best_book": {
-      "BetMGM": 8,
-      "DraftKings": 28,
-      "FanDuel": 6,
+      "BetMGM": 7,
+      "DraftKings": 27,
+      "FanDuel": 8,
       "Polymarket": 20
     },
     "n": 62,
     "source": {
-      "BetMGM": 8,
-      "DraftKings": 28,
-      "FanDuel": 6,
+      "BetMGM": 7,
+      "DraftKings": 27,
+      "FanDuel": 8,
       "Polymarket": 20
     }
   },
@@ -79,9 +79,9 @@
     }
   },
   "odds_api": {
-    "cache_age_hours": 1.47,
-    "checked_at": "2026-12-02T19:36:34+00:00",
-    "detail": "served from cache, quota untouched",
+    "cache_age_hours": 0.0,
+    "checked_at": "2026-12-02T20:11:49+00:00",
+    "detail": "fetched 60 events, quota remaining 480",
     "max_serve_hours": 24.0,
     "ok": true
   },
@@ -120,7 +120,7 @@
     "BetMGM": 22,
     "DraftKings": 80,
     "FanDuel": 72,
-    "Polymarket": 282
+    "Polymarket": 283
   },
   "rundown_dates_requested": [
     "2026-12-05"
@@ -363,7 +363,7 @@
         "selectivity": 0.0
       }
     ],
-    "checked_at": "2026-12-02T19:38:48+00:00",
+    "checked_at": "2026-12-02T20:14:29+00:00",
     "equivalent_floor": 0.71,
     "floor_in_force": 0.78,
     "gap_move": -0.0197,
@@ -385,20 +385,20 @@
       "exit_code": 0,
       "in_flight": false,
       "killed_previous_run": false,
-      "last_ok": "2026-12-02T19:36:20+00:00",
+      "last_ok": "2026-12-02T20:11:22+00:00",
       "ok": true,
-      "ran_at": "2026-12-02T19:36:20+00:00"
+      "ran_at": "2026-12-02T20:11:22+00:00"
     },
     "backfill_history": {
       "consecutive_failures": 0,
-      "duration_s": 19.9,
+      "duration_s": 20.1,
       "error": null,
       "exit_code": 0,
       "in_flight": false,
       "killed_previous_run": false,
-      "last_ok": "2026-12-02T19:36:20+00:00",
+      "last_ok": "2026-12-02T20:11:22+00:00",
       "ok": true,
-      "ran_at": "2026-12-02T19:36:20+00:00"
+      "ran_at": "2026-12-02T20:11:22+00:00"
     },
     "card_data_coverage": {
       "consecutive_failures": 0,
@@ -407,9 +407,9 @@
       "exit_code": 0,
       "in_flight": false,
       "killed_previous_run": false,
-      "last_ok": "2026-12-02T19:35:57+00:00",
+      "last_ok": "2026-12-02T20:10:59+00:00",
       "ok": true,
-      "ran_at": "2026-12-02T19:35:57+00:00"
+      "ran_at": "2026-12-02T20:10:59+00:00"
     },
     "duplicate_identities": {
       "consecutive_failures": 0,
@@ -418,20 +418,20 @@
       "exit_code": 0,
       "in_flight": false,
       "killed_previous_run": false,
-      "last_ok": "2026-12-02T19:36:21+00:00",
+      "last_ok": "2026-12-02T20:11:22+00:00",
       "ok": true,
-      "ran_at": "2026-12-02T19:36:21+00:00"
+      "ran_at": "2026-12-02T20:11:22+00:00"
     },
     "grade_prop_prices": {
       "consecutive_failures": 0,
-      "duration_s": 1.6,
+      "duration_s": 1.5,
       "error": null,
       "exit_code": 0,
       "in_flight": false,
       "killed_previous_run": false,
-      "last_ok": "2026-12-02T19:36:00+00:00",
+      "last_ok": "2026-12-02T20:11:01+00:00",
       "ok": true,
-      "ran_at": "2026-12-02T19:36:00+00:00"
+      "ran_at": "2026-12-02T20:11:01+00:00"
     },
     "landing": {
       "consecutive_failures": 0,
@@ -439,7 +439,7 @@
       "exit_code": 0,
       "in_flight": false,
       "killed_previous_run": false,
-      "last_ok": "2026-12-02T19:37:37+00:00",
+      "last_ok": "2026-12-02T20:13:18+00:00",
       "ok": true
     },
     "merge_results": {
@@ -449,9 +449,9 @@
       "exit_code": 0,
       "in_flight": false,
       "killed_previous_run": false,
-      "last_ok": "2026-12-02T19:35:58+00:00",
+      "last_ok": "2026-12-02T20:11:00+00:00",
       "ok": true,
-      "ran_at": "2026-12-02T19:35:58+00:00"
+      "ran_at": "2026-12-02T20:11:00+00:00"
     },
     "orphaned_event_rows": {
       "consecutive_failures": 0,
@@ -460,9 +460,9 @@
       "exit_code": 0,
       "in_flight": false,
       "killed_previous_run": false,
-      "last_ok": "2026-12-02T19:38:48+00:00",
+      "last_ok": "2026-12-02T20:14:30+00:00",
       "ok": true,
-      "ran_at": "2026-12-02T19:38:48+00:00"
+      "ran_at": "2026-12-02T20:14:30+00:00"
     },
     "scale_drift": {
       "consecutive_failures": 0,
@@ -471,22 +471,22 @@
       "exit_code": 0,
       "in_flight": false,
       "killed_previous_run": false,
-      "last_ok": "2026-12-02T19:38:48+00:00",
+      "last_ok": "2026-12-02T20:14:29+00:00",
       "ok": true,
-      "ran_at": "2026-12-02T19:38:48+00:00"
+      "ran_at": "2026-12-02T20:14:29+00:00"
     }
   },
   "tracked_moneyline": {
     "best_book": {
       "BetMGM": 6,
-      "DraftKings": 17,
-      "FanDuel": 5
+      "DraftKings": 16,
+      "FanDuel": 6
     },
     "n": 28,
     "source": {
       "BetMGM": 6,
-      "DraftKings": 17,
-      "FanDuel": 5
+      "DraftKings": 16,
+      "FanDuel": 6
     }
   }
 }
