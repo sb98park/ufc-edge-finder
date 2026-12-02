@@ -1,8 +1,8 @@
 {
-  "at": "2026-12-02T16:36:33+00:00",
+  "at": "2026-12-02T17:10:42+00:00",
   "card_data_coverage": {
     "carded_fighters": 54,
-    "checked_at": "2026-12-02T16:33:39+00:00",
+    "checked_at": "2026-12-02T17:06:32+00:00",
     "counts": {
       "physicals": 1
     },
@@ -79,8 +79,8 @@
     }
   },
   "odds_api": {
-    "cache_age_hours": 1.13,
-    "checked_at": "2026-12-02T16:34:15+00:00",
+    "cache_age_hours": 1.69,
+    "checked_at": "2026-12-02T17:07:34+00:00",
     "detail": "served from cache, quota untouched",
     "max_serve_hours": 24.0,
     "ok": true
@@ -120,7 +120,7 @@
     "BetMGM": 22,
     "DraftKings": 84,
     "FanDuel": 56,
-    "Polymarket": 292
+    "Polymarket": 293
   },
   "rundown_dates_requested": [
     "2026-12-05"
@@ -363,7 +363,7 @@
         "selectivity": 0.0
       }
     ],
-    "checked_at": "2026-12-02T16:36:32+00:00",
+    "checked_at": "2026-12-02T17:10:41+00:00",
     "equivalent_floor": 0.71,
     "floor_in_force": 0.78,
     "gap_move": -0.0197,
@@ -385,20 +385,20 @@
       "exit_code": 0,
       "in_flight": false,
       "killed_previous_run": false,
-      "last_ok": "2026-12-02T16:34:02+00:00",
+      "last_ok": "2026-12-02T17:07:07+00:00",
       "ok": true,
-      "ran_at": "2026-12-02T16:34:02+00:00"
+      "ran_at": "2026-12-02T17:07:07+00:00"
     },
     "backfill_history": {
       "consecutive_failures": 0,
-      "duration_s": 19.8,
+      "duration_s": 32.4,
       "error": null,
       "exit_code": 0,
       "in_flight": false,
       "killed_previous_run": false,
-      "last_ok": "2026-12-02T16:34:02+00:00",
+      "last_ok": "2026-12-02T17:07:07+00:00",
       "ok": true,
-      "ran_at": "2026-12-02T16:34:02+00:00"
+      "ran_at": "2026-12-02T17:07:07+00:00"
     },
     "card_data_coverage": {
       "consecutive_failures": 0,
@@ -407,9 +407,9 @@
       "exit_code": 0,
       "in_flight": false,
       "killed_previous_run": false,
-      "last_ok": "2026-12-02T16:33:39+00:00",
+      "last_ok": "2026-12-02T17:06:32+00:00",
       "ok": true,
-      "ran_at": "2026-12-02T16:33:39+00:00"
+      "ran_at": "2026-12-02T17:06:32+00:00"
     },
     "duplicate_identities": {
       "consecutive_failures": 0,
@@ -418,20 +418,20 @@
       "exit_code": 0,
       "in_flight": false,
       "killed_previous_run": false,
-      "last_ok": "2026-12-02T16:34:02+00:00",
+      "last_ok": "2026-12-02T17:07:08+00:00",
       "ok": true,
-      "ran_at": "2026-12-02T16:34:02+00:00"
+      "ran_at": "2026-12-02T17:07:08+00:00"
     },
     "grade_prop_prices": {
       "consecutive_failures": 0,
-      "duration_s": 1.5,
+      "duration_s": 1.4,
       "error": null,
       "exit_code": 0,
       "in_flight": false,
       "killed_previous_run": false,
-      "last_ok": "2026-12-02T16:33:42+00:00",
+      "last_ok": "2026-12-02T17:06:34+00:00",
       "ok": true,
-      "ran_at": "2026-12-02T16:33:42+00:00"
+      "ran_at": "2026-12-02T17:06:34+00:00"
     },
     "landing": {
       "consecutive_failures": 0,
@@ -439,19 +439,19 @@
       "exit_code": 0,
       "in_flight": false,
       "killed_previous_run": false,
-      "last_ok": "2026-12-02T16:35:21+00:00",
+      "last_ok": "2026-12-02T17:09:50+00:00",
       "ok": true
     },
     "merge_results": {
       "consecutive_failures": 0,
-      "duration_s": 0.7,
+      "duration_s": 0.6,
       "error": null,
       "exit_code": 0,
       "in_flight": false,
       "killed_previous_run": false,
-      "last_ok": "2026-12-02T16:33:40+00:00",
+      "last_ok": "2026-12-02T17:06:33+00:00",
       "ok": true,
-      "ran_at": "2026-12-02T16:33:40+00:00"
+      "ran_at": "2026-12-02T17:06:33+00:00"
     },
     "orphaned_event_rows": {
       "consecutive_failures": 0,
@@ -460,9 +460,9 @@
       "exit_code": 0,
       "in_flight": false,
       "killed_previous_run": false,
-      "last_ok": "2026-12-02T16:36:32+00:00",
+      "last_ok": "2026-12-02T17:10:41+00:00",
       "ok": true,
-      "ran_at": "2026-12-02T16:36:32+00:00"
+      "ran_at": "2026-12-02T17:10:41+00:00"
     },
     "scale_drift": {
       "consecutive_failures": 0,
@@ -471,9 +471,9 @@
       "exit_code": 0,
       "in_flight": false,
       "killed_previous_run": false,
-      "last_ok": "2026-12-02T16:36:32+00:00",
+      "last_ok": "2026-12-02T17:10:41+00:00",
       "ok": true,
-      "ran_at": "2026-12-02T16:36:32+00:00"
+      "ran_at": "2026-12-02T17:10:41+00:00"
     }
   },
   "tracked_moneyline": {
