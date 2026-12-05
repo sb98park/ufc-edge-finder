@@ -1,4 +1,57 @@
 {
+ "UFC Fight Night: Adesanya vs Magomedov": {
+  "bankroll": {
+   "pinned_at": "2026-12-05T18:07:45+00:00",
+   "identities": [
+    "[\"Israel Adesanya|Roman Kopylov\", [{\"fighter\": \"Israel Adesanya\", \"kind\": \"winner\"}]]",
+    "[\"Magomed Tuchalov|Ion Cutelaba\", [{\"fighter\": \"Magomed Tuchalov\", \"kind\": \"winner\"}]]"
+   ],
+   "snapshot": {
+    "legs": [
+     {
+      "label": "Israel Adesanya ML",
+      "odds_display": "-170",
+      "is_model": false,
+      "decimal_odds": 1.588235,
+      "fight_key": "Israel Adesanya|Roman Kopylov",
+      "conditions": [
+       {
+        "kind": "winner",
+        "fighter": "Israel Adesanya"
+       }
+      ],
+      "source": "BetMGM"
+     },
+     {
+      "label": "Magomed Tuchalov ML",
+      "odds_display": "-190",
+      "is_model": false,
+      "decimal_odds": 1.526316,
+      "fight_key": "Magomed Tuchalov|Ion Cutelaba",
+      "conditions": [
+       {
+        "kind": "winner",
+        "fighter": "Magomed Tuchalov"
+       }
+      ],
+      "source": "BetMGM"
+     }
+    ],
+    "has_model_legs": false,
+    "fight_ids": [
+     "card_46",
+     "card_51"
+    ],
+    "slip_id": "338e67d033b0",
+    "combined_decimal": 2.424149,
+    "combined_american": 142,
+    "combined_american_display": "+142",
+    "combined_prob": 0.3538,
+    "combined_prob_raw": 0.357,
+    "venue": "BetMGM"
+   }
+  }
+ },
  "UFC Fight Night: Procházka vs. Stirling": {
   "bankroll": {
    "pinned_at": "2026-11-21T20:02:37+00:00",
@@ -212,7 +265,6 @@
    }
   }
  },
- "UFC Fight Night: Adesanya vs Magomedov": {},
  "UFC Fight Night: Bonfim vs. Brady": {},
  "UFC Fight Night: Moicano vs. Nolan": {},
  "UFC Fight Night: Buckley vs. Malott": {},
