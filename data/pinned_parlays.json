@@ -1,57 +1,4 @@
 {
- "UFC Fight Night: Adesanya vs Magomedov": {
-  "bankroll": {
-   "pinned_at": "2026-12-05T15:52:21+00:00",
-   "identities": [
-    "[\"Abdul Hussein|Hecher Sosa\", [{\"fighter\": \"Hecher Sosa\", \"kind\": \"winner\"}]]",
-    "[\"Anvarbek Daniyalbekov|Robert Bryczek\", [{\"fighter\": \"Anvarbek Daniyalbekov\", \"kind\": \"winner\"}]]"
-   ],
-   "snapshot": {
-    "legs": [
-     {
-      "label": "Hecher Sosa ML",
-      "odds_display": "+170",
-      "is_model": false,
-      "decimal_odds": 2.7,
-      "fight_key": "Abdul Hussein|Hecher Sosa",
-      "conditions": [
-       {
-        "kind": "winner",
-        "fighter": "Hecher Sosa"
-       }
-      ],
-      "source": "DraftKings"
-     },
-     {
-      "label": "Anvarbek Daniyalbekov ML",
-      "odds_display": "-305",
-      "is_model": false,
-      "decimal_odds": 1.327869,
-      "fight_key": "Anvarbek Daniyalbekov|Robert Bryczek",
-      "conditions": [
-       {
-        "kind": "winner",
-        "fighter": "Anvarbek Daniyalbekov"
-       }
-      ],
-      "source": "DraftKings"
-     }
-    ],
-    "has_model_legs": false,
-    "fight_ids": [
-     "card_53",
-     "card_59"
-    ],
-    "slip_id": "a7cdef7a68c3",
-    "combined_decimal": 3.585246,
-    "combined_american": 259,
-    "combined_american_display": "+259",
-    "combined_prob": 0.418,
-    "combined_prob_raw": 0.3365,
-    "venue": "DraftKings"
-   }
-  }
- },
  "UFC Fight Night: Procházka vs. Stirling": {
   "bankroll": {
    "pinned_at": "2026-11-21T20:02:37+00:00",
@@ -265,6 +212,7 @@
    }
   }
  },
+ "UFC Fight Night: Adesanya vs Magomedov": {},
  "UFC Fight Night: Bonfim vs. Brady": {},
  "UFC Fight Night: Moicano vs. Nolan": {},
  "UFC Fight Night: Buckley vs. Malott": {},
