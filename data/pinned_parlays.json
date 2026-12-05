@@ -1,37 +1,37 @@
 {
  "UFC Fight Night: Adesanya vs Magomedov": {
   "bankroll": {
-   "pinned_at": "2026-12-02T23:02:26+00:00",
+   "pinned_at": "2026-12-05T15:52:21+00:00",
    "identities": [
-    "[\"Abdul Hussein|Hecher Sosa\", [{\"fighter\": \"Abdul Hussein\", \"kind\": \"winner\"}]]",
-    "[\"Pavel Andrusca|Mehemmedeli Osmanli\", [{\"fighter\": \"Pavel Andrusca\", \"kind\": \"winner\"}]]"
+    "[\"Abdul Hussein|Hecher Sosa\", [{\"fighter\": \"Hecher Sosa\", \"kind\": \"winner\"}]]",
+    "[\"Anvarbek Daniyalbekov|Robert Bryczek\", [{\"fighter\": \"Anvarbek Daniyalbekov\", \"kind\": \"winner\"}]]"
    ],
    "snapshot": {
     "legs": [
      {
-      "label": "Abdul Hussein ML",
-      "odds_display": "-205",
+      "label": "Hecher Sosa ML",
+      "odds_display": "+170",
       "is_model": false,
-      "decimal_odds": 1.487805,
+      "decimal_odds": 2.7,
       "fight_key": "Abdul Hussein|Hecher Sosa",
       "conditions": [
        {
         "kind": "winner",
-        "fighter": "Abdul Hussein"
+        "fighter": "Hecher Sosa"
        }
       ],
       "source": "DraftKings"
      },
      {
-      "label": "Pavel Andrusca ML",
-      "odds_display": "-142",
+      "label": "Anvarbek Daniyalbekov ML",
+      "odds_display": "-305",
       "is_model": false,
-      "decimal_odds": 1.704225,
-      "fight_key": "Pavel Andrusca|Mehemmedeli Osmanli",
+      "decimal_odds": 1.327869,
+      "fight_key": "Anvarbek Daniyalbekov|Robert Bryczek",
       "conditions": [
        {
         "kind": "winner",
-        "fighter": "Pavel Andrusca"
+        "fighter": "Anvarbek Daniyalbekov"
        }
       ],
       "source": "DraftKings"
@@ -40,14 +40,14 @@
     "has_model_legs": false,
     "fight_ids": [
      "card_53",
-     "card_57"
+     "card_59"
     ],
-    "slip_id": "361c820b7258",
-    "combined_decimal": 2.535555,
-    "combined_american": 154,
-    "combined_american_display": "+154",
-    "combined_prob": 0.3401,
-    "combined_prob_raw": 0.3189,
+    "slip_id": "a7cdef7a68c3",
+    "combined_decimal": 3.585246,
+    "combined_american": 259,
+    "combined_american_display": "+259",
+    "combined_prob": 0.4601,
+    "combined_prob_raw": 0.3365,
     "venue": "DraftKings"
    }
   }
