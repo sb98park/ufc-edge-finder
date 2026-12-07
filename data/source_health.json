@@ -1,8 +1,8 @@
 {
-  "at": "2026-12-07T04:49:09+00:00",
+  "at": "2026-12-07T05:23:41+00:00",
   "card_data_coverage": {
     "carded_fighters": 25,
-    "checked_at": "2026-12-07T04:46:02+00:00",
+    "checked_at": "2026-12-07T05:21:01+00:00",
     "counts": {},
     "findings": []
   },
@@ -30,16 +30,16 @@
   "edges_two_way": {
     "best_book": {
       "BetMGM": 10,
-      "DraftKings": 8,
+      "DraftKings": 10,
       "FanDuel": 10,
       "Polymarket": 8
     },
     "books_quoting": {
-      "1.0": 18,
+      "1.0": 20,
       "2.0": 4,
       "3.0": 14
     },
-    "n": 36
+    "n": 38
   },
   "moneyline": {
     "best_book": {
@@ -77,9 +77,9 @@
     }
   },
   "odds_api": {
-    "cache_age_hours": 1.75,
-    "checked_at": "2026-12-07T04:46:57+00:00",
-    "detail": "served from cache, quota untouched",
+    "cache_age_hours": 0.0,
+    "checked_at": "2026-12-07T05:21:55+00:00",
+    "detail": "fetched 41 events, quota remaining 426",
     "max_serve_hours": 24.0,
     "ok": true
   },
@@ -99,12 +99,12 @@
       "reference_only_legs": 0
     },
     "bankroll/BetMGM": {
-      "combinations_considered": 1,
+      "combinations_considered": 7,
       "reason": "built",
       "slips": 1
     },
     "bankroll/DraftKings": {
-      "combinations_considered": 1,
+      "combinations_considered": 3,
       "reason": "built",
       "slips": 1
     },
@@ -116,7 +116,7 @@
   },
   "rows_by_source": {
     "BetMGM": 18,
-    "DraftKings": 32,
+    "DraftKings": 34,
     "FanDuel": 38,
     "Polymarket": 59
   },
@@ -359,21 +359,32 @@
         "model_p90": 0.685,
         "priced": 16,
         "selectivity": 0.0
+      },
+      {
+        "clearing_floor": 0,
+        "date": "2026-12-12",
+        "event": "UFC 335: Oliveira vs. Lopes",
+        "fights": 13,
+        "gap_p90": -0.0791,
+        "market_p90": 0.7635,
+        "model_p90": 0.6844,
+        "priced": 10,
+        "selectivity": 0.0
       }
     ],
-    "checked_at": "2026-12-07T04:49:08+00:00",
-    "equivalent_floor": 0.709,
+    "checked_at": "2026-12-07T05:23:40+00:00",
+    "equivalent_floor": 0.704,
     "floor_in_force": 0.78,
-    "gap_move": -0.0202,
+    "gap_move": -0.024,
     "trailing_cards": 6,
-    "trailing_gap_p90": -0.0048,
-    "trailing_selectivity": 0.0652,
+    "trailing_gap_p90": -0.0086,
+    "trailing_selectivity": 0.0667,
     "verdict": "watch"
   },
   "shadow_ledger": {
     "detail": "set-once fields intact",
     "ok": true,
-    "rows": 57
+    "rows": 58
   },
   "steps": {
     "backfill_fight_stats": {
@@ -383,20 +394,20 @@
       "exit_code": 0,
       "in_flight": false,
       "killed_previous_run": false,
-      "last_ok": "2026-12-07T04:46:33+00:00",
+      "last_ok": "2026-12-07T05:21:31+00:00",
       "ok": true,
-      "ran_at": "2026-12-07T04:46:33+00:00"
+      "ran_at": "2026-12-07T05:21:31+00:00"
     },
     "backfill_history": {
       "consecutive_failures": 0,
-      "duration_s": 26.4,
+      "duration_s": 26.0,
       "error": null,
       "exit_code": 0,
       "in_flight": false,
       "killed_previous_run": false,
-      "last_ok": "2026-12-07T04:46:32+00:00",
+      "last_ok": "2026-12-07T05:21:30+00:00",
       "ok": true,
-      "ran_at": "2026-12-07T04:46:32+00:00"
+      "ran_at": "2026-12-07T05:21:30+00:00"
     },
     "card_data_coverage": {
       "consecutive_failures": 0,
@@ -405,9 +416,9 @@
       "exit_code": 0,
       "in_flight": false,
       "killed_previous_run": false,
-      "last_ok": "2026-12-07T04:46:03+00:00",
+      "last_ok": "2026-12-07T05:21:01+00:00",
       "ok": true,
-      "ran_at": "2026-12-07T04:46:03+00:00"
+      "ran_at": "2026-12-07T05:21:01+00:00"
     },
     "duplicate_identities": {
       "consecutive_failures": 0,
@@ -416,9 +427,9 @@
       "exit_code": 0,
       "in_flight": false,
       "killed_previous_run": false,
-      "last_ok": "2026-12-07T04:46:33+00:00",
+      "last_ok": "2026-12-07T05:21:31+00:00",
       "ok": true,
-      "ran_at": "2026-12-07T04:46:33+00:00"
+      "ran_at": "2026-12-07T05:21:31+00:00"
     },
     "grade_prop_prices": {
       "consecutive_failures": 0,
@@ -427,9 +438,9 @@
       "exit_code": 0,
       "in_flight": false,
       "killed_previous_run": false,
-      "last_ok": "2026-12-07T04:46:06+00:00",
+      "last_ok": "2026-12-07T05:21:04+00:00",
       "ok": true,
-      "ran_at": "2026-12-07T04:46:06+00:00"
+      "ran_at": "2026-12-07T05:21:04+00:00"
     },
     "landing": {
       "consecutive_failures": 0,
@@ -437,7 +448,7 @@
       "exit_code": 0,
       "in_flight": false,
       "killed_previous_run": false,
-      "last_ok": "2026-12-07T04:47:48+00:00",
+      "last_ok": "2026-12-07T05:22:44+00:00",
       "ok": true
     },
     "merge_results": {
@@ -447,9 +458,9 @@
       "exit_code": 0,
       "in_flight": false,
       "killed_previous_run": false,
-      "last_ok": "2026-12-07T04:46:03+00:00",
+      "last_ok": "2026-12-07T05:21:02+00:00",
       "ok": true,
-      "ran_at": "2026-12-07T04:46:03+00:00"
+      "ran_at": "2026-12-07T05:21:02+00:00"
     },
     "orphaned_event_rows": {
       "consecutive_failures": 0,
@@ -458,9 +469,9 @@
       "exit_code": 0,
       "in_flight": false,
       "killed_previous_run": false,
-      "last_ok": "2026-12-07T04:49:08+00:00",
+      "last_ok": "2026-12-07T05:23:40+00:00",
       "ok": true,
-      "ran_at": "2026-12-07T04:49:08+00:00"
+      "ran_at": "2026-12-07T05:23:40+00:00"
     },
     "scale_drift": {
       "consecutive_failures": 0,
@@ -469,14 +480,24 @@
       "exit_code": 0,
       "in_flight": false,
       "killed_previous_run": false,
-      "last_ok": "2026-12-07T04:49:08+00:00",
+      "last_ok": "2026-12-07T05:23:40+00:00",
       "ok": true,
-      "ran_at": "2026-12-07T04:49:08+00:00"
+      "ran_at": "2026-12-07T05:23:40+00:00"
     }
   },
   "tracked_moneyline": {
-    "best_book": {},
-    "n": 0,
-    "source": {}
+    "best_book": {
+      "BetMGM": 9,
+      "DraftKings": 5,
+      "FanDuel": 2,
+      "Polymarket": 4
+    },
+    "n": 20,
+    "source": {
+      "BetMGM": 9,
+      "DraftKings": 5,
+      "FanDuel": 2,
+      "Polymarket": 4
+    }
   }
 }

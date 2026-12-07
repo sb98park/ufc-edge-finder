@@ -1,4 +1,57 @@
 {
+ "UFC 335: Oliveira vs. Lopes": {
+  "bankroll": {
+   "pinned_at": "2026-12-07T05:22:20+00:00",
+   "identities": [
+    "[\"Charles Oliveira|Diego Lopes\", [{\"fighter\": \"Charles Oliveira\", \"kind\": \"winner\"}]]",
+    "[\"Quentin Pasley|Junior Tafa\", [{\"fighter\": \"Quentin Pasley\", \"kind\": \"winner\"}]]"
+   ],
+   "snapshot": {
+    "legs": [
+     {
+      "label": "Charles Oliveira ML",
+      "odds_display": "-150",
+      "is_model": false,
+      "decimal_odds": 1.666667,
+      "fight_key": "Charles Oliveira|Diego Lopes",
+      "conditions": [
+       {
+        "kind": "winner",
+        "fighter": "Charles Oliveira"
+       }
+      ],
+      "source": "BetMGM"
+     },
+     {
+      "label": "Quentin Pasley ML",
+      "odds_display": "-375",
+      "is_model": false,
+      "decimal_odds": 1.266667,
+      "fight_key": "Quentin Pasley|Junior Tafa",
+      "conditions": [
+       {
+        "kind": "winner",
+        "fighter": "Quentin Pasley"
+       }
+      ],
+      "source": "BetMGM"
+     }
+    ],
+    "has_model_legs": false,
+    "fight_ids": [
+     "card_0",
+     "card_10"
+    ],
+    "slip_id": "2642bb459eb2",
+    "combined_decimal": 2.111111,
+    "combined_american": 111,
+    "combined_american_display": "+111",
+    "combined_prob": 0.4204,
+    "combined_prob_raw": 0.3709,
+    "venue": "BetMGM"
+   }
+  }
+ },
  "UFC Fight Night: Procházka vs. Stirling": {
   "bankroll": {
    "pinned_at": "2026-11-21T20:02:37+00:00",
@@ -218,6 +271,5 @@
  "UFC Fight Night: Buckley vs. Malott": {},
  "UFC Fight Night: Allen vs. Duncan": {},
  "UFC Fight Night: Rosas Jr. vs. Barcelos": {},
- "UFC 331: Van vs. Pantoja 2": {},
- "Noche UFC: Silva vs. Delgado": {}
+ "UFC 331: Van vs. Pantoja 2": {}
 }
