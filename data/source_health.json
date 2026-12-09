@@ -1,8 +1,8 @@
 {
-  "at": "2026-12-09T11:29:40+00:00",
+  "at": "2026-12-09T12:04:36+00:00",
   "card_data_coverage": {
     "carded_fighters": 31,
-    "checked_at": "2026-12-09T11:26:37+00:00",
+    "checked_at": "2026-12-09T12:01:34+00:00",
     "counts": {},
     "findings": []
   },
@@ -30,8 +30,8 @@
   "edges_two_way": {
     "best_book": {
       "BetMGM": 12,
-      "DraftKings": 18,
-      "FanDuel": 4,
+      "DraftKings": 19,
+      "FanDuel": 3,
       "Polymarket": 68
     },
     "books_quoting": {
@@ -44,15 +44,15 @@
   "moneyline": {
     "best_book": {
       "BetMGM": 12,
-      "DraftKings": 10,
-      "FanDuel": 4,
+      "DraftKings": 11,
+      "FanDuel": 3,
       "Polymarket": 4
     },
     "n": 30,
     "source": {
       "BetMGM": 12,
-      "DraftKings": 10,
-      "FanDuel": 4,
+      "DraftKings": 11,
+      "FanDuel": 3,
       "Polymarket": 4
     }
   },
@@ -77,9 +77,9 @@
     }
   },
   "odds_api": {
-    "cache_age_hours": 0.0,
-    "checked_at": "2026-12-09T11:27:41+00:00",
-    "detail": "fetched 43 events, quota remaining 402",
+    "cache_age_hours": 0.58,
+    "checked_at": "2026-12-09T12:02:19+00:00",
+    "detail": "served from cache, quota untouched",
     "max_serve_hours": 24.0,
     "ok": true
   },
@@ -117,7 +117,7 @@
   "rows_by_source": {
     "BetMGM": 22,
     "DraftKings": 42,
-    "FanDuel": 34,
+    "FanDuel": 32,
     "Polymarket": 166
   },
   "rundown_dates_requested": [
@@ -372,7 +372,7 @@
         "selectivity": 0.0625
       }
     ],
-    "checked_at": "2026-12-09T11:29:39+00:00",
+    "checked_at": "2026-12-09T12:04:35+00:00",
     "equivalent_floor": 0.705,
     "floor_in_force": 0.78,
     "gap_move": -0.0186,
@@ -389,58 +389,58 @@
   "steps": {
     "backfill_fight_stats": {
       "consecutive_failures": 0,
+      "duration_s": 0.6,
+      "error": null,
+      "exit_code": 0,
+      "in_flight": false,
+      "killed_previous_run": false,
+      "last_ok": "2026-12-09T12:02:02+00:00",
+      "ok": true,
+      "ran_at": "2026-12-09T12:02:02+00:00"
+    },
+    "backfill_history": {
+      "consecutive_failures": 0,
+      "duration_s": 23.4,
+      "error": null,
+      "exit_code": 0,
+      "in_flight": false,
+      "killed_previous_run": false,
+      "last_ok": "2026-12-09T12:02:01+00:00",
+      "ok": true,
+      "ran_at": "2026-12-09T12:02:01+00:00"
+    },
+    "card_data_coverage": {
+      "consecutive_failures": 0,
       "duration_s": 0.5,
       "error": null,
       "exit_code": 0,
       "in_flight": false,
       "killed_previous_run": false,
-      "last_ok": "2026-12-09T11:27:15+00:00",
+      "last_ok": "2026-12-09T12:01:34+00:00",
       "ok": true,
-      "ran_at": "2026-12-09T11:27:15+00:00"
-    },
-    "backfill_history": {
-      "consecutive_failures": 0,
-      "duration_s": 33.8,
-      "error": null,
-      "exit_code": 0,
-      "in_flight": false,
-      "killed_previous_run": false,
-      "last_ok": "2026-12-09T11:27:14+00:00",
-      "ok": true,
-      "ran_at": "2026-12-09T11:27:14+00:00"
-    },
-    "card_data_coverage": {
-      "consecutive_failures": 0,
-      "duration_s": 0.4,
-      "error": null,
-      "exit_code": 0,
-      "in_flight": false,
-      "killed_previous_run": false,
-      "last_ok": "2026-12-09T11:26:37+00:00",
-      "ok": true,
-      "ran_at": "2026-12-09T11:26:37+00:00"
+      "ran_at": "2026-12-09T12:01:34+00:00"
     },
     "duplicate_identities": {
       "consecutive_failures": 0,
-      "duration_s": 0.4,
+      "duration_s": 0.5,
       "error": null,
       "exit_code": 0,
       "in_flight": false,
       "killed_previous_run": false,
-      "last_ok": "2026-12-09T11:27:15+00:00",
+      "last_ok": "2026-12-09T12:02:02+00:00",
       "ok": true,
-      "ran_at": "2026-12-09T11:27:15+00:00"
+      "ran_at": "2026-12-09T12:02:02+00:00"
     },
     "grade_prop_prices": {
       "consecutive_failures": 0,
-      "duration_s": 1.9,
+      "duration_s": 2.6,
       "error": null,
       "exit_code": 0,
       "in_flight": false,
       "killed_previous_run": false,
-      "last_ok": "2026-12-09T11:26:40+00:00",
+      "last_ok": "2026-12-09T12:01:38+00:00",
       "ok": true,
-      "ran_at": "2026-12-09T11:26:40+00:00"
+      "ran_at": "2026-12-09T12:01:38+00:00"
     },
     "landing": {
       "consecutive_failures": 0,
@@ -448,19 +448,19 @@
       "exit_code": 0,
       "in_flight": false,
       "killed_previous_run": false,
-      "last_ok": "2026-12-09T11:28:42+00:00",
+      "last_ok": "2026-12-09T12:03:24+00:00",
       "ok": true
     },
     "merge_results": {
       "consecutive_failures": 0,
-      "duration_s": 0.7,
+      "duration_s": 1.3,
       "error": null,
       "exit_code": 0,
       "in_flight": false,
       "killed_previous_run": false,
-      "last_ok": "2026-12-09T11:26:38+00:00",
+      "last_ok": "2026-12-09T12:01:35+00:00",
       "ok": true,
-      "ran_at": "2026-12-09T11:26:38+00:00"
+      "ran_at": "2026-12-09T12:01:35+00:00"
     },
     "orphaned_event_rows": {
       "consecutive_failures": 0,
@@ -469,34 +469,34 @@
       "exit_code": 0,
       "in_flight": false,
       "killed_previous_run": false,
-      "last_ok": "2026-12-09T11:29:39+00:00",
+      "last_ok": "2026-12-09T12:04:35+00:00",
       "ok": true,
-      "ran_at": "2026-12-09T11:29:39+00:00"
+      "ran_at": "2026-12-09T12:04:35+00:00"
     },
     "scale_drift": {
       "consecutive_failures": 0,
-      "duration_s": 0.3,
+      "duration_s": 0.4,
       "error": null,
       "exit_code": 0,
       "in_flight": false,
       "killed_previous_run": false,
-      "last_ok": "2026-12-09T11:29:39+00:00",
+      "last_ok": "2026-12-09T12:04:35+00:00",
       "ok": true,
-      "ran_at": "2026-12-09T11:29:39+00:00"
+      "ran_at": "2026-12-09T12:04:35+00:00"
     }
   },
   "tracked_moneyline": {
     "best_book": {
       "BetMGM": 12,
-      "DraftKings": 8,
-      "FanDuel": 2,
+      "DraftKings": 9,
+      "FanDuel": 1,
       "Polymarket": 4
     },
     "n": 26,
     "source": {
       "BetMGM": 12,
-      "DraftKings": 8,
-      "FanDuel": 2,
+      "DraftKings": 9,
+      "FanDuel": 1,
       "Polymarket": 4
     }
   }
