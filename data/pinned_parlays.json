@@ -1,57 +1,4 @@
 {
- "UFC 335: Oliveira vs. Lopes": {
-  "bankroll": {
-   "pinned_at": "2026-12-07T05:22:20+00:00",
-   "identities": [
-    "[\"Charles Oliveira|Diego Lopes\", [{\"fighter\": \"Charles Oliveira\", \"kind\": \"winner\"}]]",
-    "[\"Quentin Pasley|Junior Tafa\", [{\"fighter\": \"Quentin Pasley\", \"kind\": \"winner\"}]]"
-   ],
-   "snapshot": {
-    "legs": [
-     {
-      "label": "Charles Oliveira ML",
-      "odds_display": "-162",
-      "is_model": false,
-      "decimal_odds": 1.617284,
-      "fight_key": "Charles Oliveira|Diego Lopes",
-      "conditions": [
-       {
-        "kind": "winner",
-        "fighter": "Charles Oliveira"
-       }
-      ],
-      "source": "DraftKings"
-     },
-     {
-      "label": "Quentin Pasley ML",
-      "odds_display": "-395",
-      "is_model": false,
-      "decimal_odds": 1.253165,
-      "fight_key": "Quentin Pasley|Junior Tafa",
-      "conditions": [
-       {
-        "kind": "winner",
-        "fighter": "Quentin Pasley"
-       }
-      ],
-      "source": "DraftKings"
-     }
-    ],
-    "has_model_legs": false,
-    "fight_ids": [
-     "card_0",
-     "card_11"
-    ],
-    "slip_id": "1450ea27d6ac",
-    "combined_decimal": 2.026723,
-    "combined_american": 103,
-    "combined_american_display": "+103",
-    "combined_prob": 0.4482,
-    "combined_prob_raw": 0.3709,
-    "venue": "DraftKings"
-   }
-  }
- },
  "UFC Fight Night: Procházka vs. Stirling": {
   "bankroll": {
    "pinned_at": "2026-11-21T20:02:37+00:00",
@@ -265,6 +212,7 @@
    }
   }
  },
+ "UFC 335: Oliveira vs. Lopes": {},
  "UFC Fight Night: Adesanya vs Magomedov": {},
  "UFC Fight Night: Bonfim vs. Brady": {},
  "UFC Fight Night: Moicano vs. Nolan": {},
