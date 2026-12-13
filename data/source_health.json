@@ -1,505 +1,12 @@
 {
-  "at": "2026-12-13T22:22:45+00:00",
+  "at": "2026-12-13T22:57:10+00:00",
   "card_data_coverage": {
     "carded_fighters": 106,
-    "checked_at": "2026-12-13T22:16:42+00:00",
+    "checked_at": "2026-12-13T22:52:30+00:00",
     "counts": {
-      "history": 49,
-      "layoff": 14,
       "physicals": 3
     },
-    "findings": [
-      {
-        "detail": "11 of 45 bouts in fight_history (24%) -- layoff, form and Elo all read a partial sample",
-        "event": "UFC Fight Night: Rodriguez vs. Garcia",
-        "event_date": "2027-01-16",
-        "fighter": "Chris Curtis",
-        "last_fight_date": "2026-03-14",
-        "severity": "history"
-      },
-      {
-        "detail": "15 of 26 bouts in fight_history (58%) -- layoff, form and Elo all read a partial sample",
-        "event": "UFC Fight Night: Rodriguez vs. Garcia",
-        "event_date": "2027-01-16",
-        "fighter": "Daniel Rodriguez",
-        "last_fight_date": "2026-08-01",
-        "severity": "history"
-      },
-      {
-        "detail": "2 of 11 bouts in fight_history (18%) -- layoff, form and Elo all read a partial sample",
-        "event": "UFC Fight Night: Rodriguez vs. Garcia",
-        "event_date": "2027-01-16",
-        "fighter": "Elisha Ellison",
-        "last_fight_date": "2026-07-11",
-        "severity": "history"
-      },
-      {
-        "detail": "1 of 14 bouts in fight_history (7%) -- layoff, form and Elo all read a partial sample",
-        "event": "UFC Fight Night: Rodriguez vs. Garcia",
-        "event_date": "2027-01-16",
-        "fighter": "Gokhan Saricam",
-        "last_fight_date": "2026-04-18",
-        "severity": "history"
-      },
-      {
-        "detail": "1 of 13 bouts in fight_history (8%) -- layoff, form and Elo all read a partial sample",
-        "event": "UFC Fight Night: Rodriguez vs. Garcia",
-        "event_date": "2027-01-16",
-        "fighter": "John Garza",
-        "last_fight_date": "2026-07-11",
-        "severity": "history"
-      },
-      {
-        "detail": "1 of 9 bouts in fight_history (11%) -- layoff, form and Elo all read a partial sample",
-        "event": "UFC Fight Night: Rodriguez vs. Garcia",
-        "event_date": "2027-01-16",
-        "fighter": "Magomed Zaynukov",
-        "last_fight_date": "2026-07-25",
-        "severity": "history"
-      },
-      {
-        "detail": "0 of 12 bouts in fight_history (0%) -- layoff, form and Elo all read a partial sample",
-        "event": "UFC Fight Night: Rodriguez vs. Garcia",
-        "event_date": "2027-01-16",
-        "fighter": "Piero Guaylupo",
-        "last_fight_date": "2026-09-22",
-        "severity": "history"
-      },
-      {
-        "detail": "5 of 19 bouts in fight_history (26%) -- layoff, form and Elo all read a partial sample",
-        "event": "UFC Fight Night: Rodriguez vs. Garcia",
-        "event_date": "2027-01-16",
-        "fighter": "Robert Valentin",
-        "last_fight_date": "2026-08-01",
-        "severity": "history"
-      },
-      {
-        "detail": "11 of 25 bouts in fight_history (44%) -- layoff, form and Elo all read a partial sample",
-        "event": "UFC Fight Night: Rodriguez vs. Garcia",
-        "event_date": "2027-01-16",
-        "fighter": "Steve Garcia",
-        "last_fight_date": "2026-06-15",
-        "severity": "history"
-      },
-      {
-        "detail": "4 of 16 bouts in fight_history (25%) -- layoff, form and Elo all read a partial sample",
-        "event": "UFC Fight Night: Rodriguez vs. Garcia",
-        "event_date": "2027-01-16",
-        "fighter": "Toshiomi Kazama",
-        "last_fight_date": "2025-08-09",
-        "severity": "history"
-      },
-      {
-        "detail": "1 of 8 bouts in fight_history (12%) -- layoff, form and Elo all read a partial sample",
-        "event": "UFC Fight Night: Brady vs. Bonfim",
-        "event_date": "2027-01-23",
-        "fighter": "Anna Melisano",
-        "last_fight_date": "2026-07-18",
-        "severity": "history"
-      },
-      {
-        "detail": "0 of 8 bouts in fight_history (0%) -- layoff, form and Elo all read a partial sample",
-        "event": "UFC Fight Night: Brady vs. Bonfim",
-        "event_date": "2027-01-23",
-        "fighter": "Christopher Alvidrez",
-        "last_fight_date": "2025-10-01",
-        "severity": "history"
-      },
-      {
-        "detail": "1 of 8 bouts in fight_history (12%) -- layoff, form and Elo all read a partial sample",
-        "event": "UFC Fight Night: Brady vs. Bonfim",
-        "event_date": "2027-01-23",
-        "fighter": "Ezra Elliott",
-        "last_fight_date": "2026-07-18",
-        "severity": "history"
-      },
-      {
-        "detail": "1 of 9 bouts in fight_history (11%) -- layoff, form and Elo all read a partial sample",
-        "event": "UFC Fight Night: Brady vs. Bonfim",
-        "event_date": "2027-01-23",
-        "fighter": "Marina Spasi\u0107",
-        "last_fight_date": "2026-08-01",
-        "severity": "history"
-      },
-      {
-        "detail": "10 of 27 bouts in fight_history (37%) -- layoff, form and Elo all read a partial sample",
-        "event": "UFC Fight Night: Brady vs. Bonfim",
-        "event_date": "2027-01-23",
-        "fighter": "Pat Sabatini",
-        "last_fight_date": "2026-05-09",
-        "severity": "history"
-      },
-      {
-        "detail": "3 of 14 bouts in fight_history (21%) -- layoff, form and Elo all read a partial sample",
-        "event": "UFC Fight Night: Brady vs. Bonfim",
-        "event_date": "2027-01-23",
-        "fighter": "Ramon Taveras",
-        "last_fight_date": "2025-09-27",
-        "severity": "history"
-      },
-      {
-        "detail": "0 of 7 bouts in fight_history (0%) -- layoff, form and Elo all read a partial sample",
-        "event": "UFC Fight Night: Brady vs. Bonfim",
-        "event_date": "2027-01-23",
-        "fighter": "Roman Puga",
-        "last_fight_date": "2026-08-18",
-        "severity": "history"
-      },
-      {
-        "detail": "0 of 3 bouts in fight_history (0%) -- layoff, form and Elo all read a partial sample",
-        "event": "UFC Fight Night: Brady vs. Bonfim",
-        "event_date": "2027-01-23",
-        "fighter": "Smilla Sundell",
-        "last_fight_date": "2026-10-13",
-        "severity": "history"
-      },
-      {
-        "detail": "1 of 13 bouts in fight_history (8%) -- layoff, form and Elo all read a partial sample",
-        "event": "UFC Fight Night: Brady vs. Bonfim",
-        "event_date": "2027-01-23",
-        "fighter": "Trent Miller",
-        "last_fight_date": "2026-08-18",
-        "severity": "history"
-      },
-      {
-        "detail": "7 of 28 bouts in fight_history (25%) -- layoff, form and Elo all read a partial sample",
-        "event": "UFC Fight Night: Brady vs. Bonfim",
-        "event_date": "2027-01-23",
-        "fighter": "Vinicius Oliveira",
-        "last_fight_date": "2026-06-20",
-        "severity": "history"
-      },
-      {
-        "detail": "7 of 31 bouts in fight_history (23%) -- layoff, form and Elo all read a partial sample",
-        "event": "UFC 336: Van vs. Kape",
-        "event_date": "2027-01-30",
-        "fighter": "Carlos Prates",
-        "last_fight_date": "2026-05-02",
-        "severity": "history"
-      },
-      {
-        "detail": "2 of 12 bouts in fight_history (17%) -- layoff, form and Elo all read a partial sample",
-        "event": "UFC 336: Van vs. Kape",
-        "event_date": "2027-01-30",
-        "fighter": "Lance Gibson Jr.",
-        "last_fight_date": "2026-03-28",
-        "severity": "history"
-      },
-      {
-        "detail": "0 of 10 bouts in fight_history (0%) -- layoff, form and Elo all read a partial sample",
-        "event": "UFC 336: Van vs. Kape",
-        "event_date": "2027-01-30",
-        "fighter": "Louis Lee Scott",
-        "last_fight_date": "2025-08-20",
-        "severity": "history"
-      },
-      {
-        "detail": "14 of 30 bouts in fight_history (47%) -- layoff, form and Elo all read a partial sample",
-        "event": "UFC 336: Van vs. Kape",
-        "event_date": "2027-01-30",
-        "fighter": "Manel Kape",
-        "last_fight_date": "2026-06-20",
-        "severity": "history"
-      },
-      {
-        "detail": "7 of 19 bouts in fight_history (37%) -- layoff, form and Elo all read a partial sample",
-        "event": "UFC 336: Van vs. Kape",
-        "event_date": "2027-01-30",
-        "fighter": "Michael Morales",
-        "last_fight_date": "2025-11-15",
-        "severity": "history"
-      },
-      {
-        "detail": "0 of 9 bouts in fight_history (0%) -- layoff, form and Elo all read a partial sample",
-        "event": "UFC 336: Van vs. Kape",
-        "event_date": "2027-01-30",
-        "fighter": "Sean Clancy Jr.",
-        "last_fight_date": "2026-08-25",
-        "severity": "history"
-      },
-      {
-        "detail": "3 of 14 bouts in fight_history (21%) -- layoff, form and Elo all read a partial sample",
-        "event": "UFC 336: Van vs. Kape",
-        "event_date": "2027-01-30",
-        "fighter": "Serhiy Sidey",
-        "last_fight_date": "2025-05-03",
-        "severity": "history"
-      },
-      {
-        "detail": "1 of 18 bouts in fight_history (6%) -- layoff, form and Elo all read a partial sample",
-        "event": "UFC 336: Van vs. Kape",
-        "event_date": "2027-01-30",
-        "fighter": "Vlasto \u010cepo",
-        "last_fight_date": "2026-08-01",
-        "severity": "history"
-      },
-      {
-        "detail": "0 of 13 bouts in fight_history (0%) -- layoff, form and Elo all read a partial sample",
-        "event": "UFC Fight Night: Salkilld vs. Saint Denis",
-        "event_date": "2027-02-06",
-        "fighter": "Bo Hyun Park",
-        "last_fight_date": "2026-08-28",
-        "severity": "history"
-      },
-      {
-        "detail": "6 of 22 bouts in fight_history (27%) -- layoff, form and Elo all read a partial sample",
-        "event": "UFC Fight Night: Salkilld vs. Saint Denis",
-        "event_date": "2027-02-06",
-        "fighter": "Bogdan Guskov",
-        "last_fight_date": "2025-12-06",
-        "severity": "history"
-      },
-      {
-        "detail": "0 of 13 bouts in fight_history (0%) -- layoff, form and Elo all read a partial sample",
-        "event": "UFC Fight Night: Salkilld vs. Saint Denis",
-        "event_date": "2027-02-06",
-        "fighter": "Dagiisuren Chagnaadorj",
-        "last_fight_date": "2026-05-28",
-        "severity": "history"
-      },
-      {
-        "detail": "0 of 8 bouts in fight_history (0%) -- layoff, form and Elo all read a partial sample",
-        "event": "UFC Fight Night: Salkilld vs. Saint Denis",
-        "event_date": "2027-02-06",
-        "fighter": "George Mangos",
-        "last_fight_date": "2025-08-12",
-        "severity": "history"
-      },
-      {
-        "detail": "1 of 17 bouts in fight_history (6%) -- layoff, form and Elo all read a partial sample",
-        "event": "UFC Fight Night: Salkilld vs. Saint Denis",
-        "event_date": "2027-02-06",
-        "fighter": "Jiniushiyue",
-        "last_fight_date": "2024-05-19",
-        "severity": "history"
-      },
-      {
-        "detail": "2 of 11 bouts in fight_history (18%) -- layoff, form and Elo all read a partial sample",
-        "event": "UFC Fight Night: Salkilld vs. Saint Denis",
-        "event_date": "2027-02-06",
-        "fighter": "Jonathan Micallef",
-        "last_fight_date": "2026-05-02",
-        "severity": "history"
-      },
-      {
-        "detail": "6 of 14 bouts in fight_history (43%) -- layoff, form and Elo all read a partial sample",
-        "event": "UFC Fight Night: Salkilld vs. Saint Denis",
-        "event_date": "2027-02-06",
-        "fighter": "Josiane Nunes",
-        "last_fight_date": "2025-03-15",
-        "severity": "history"
-      },
-      {
-        "detail": "4 of 19 bouts in fight_history (21%) -- layoff, form and Elo all read a partial sample",
-        "event": "UFC Fight Night: Salkilld vs. Saint Denis",
-        "event_date": "2027-02-06",
-        "fighter": "Kaan Ofli",
-        "last_fight_date": "2026-06-27",
-        "severity": "history"
-      },
-      {
-        "detail": "1 of 31 bouts in fight_history (3%) -- layoff, form and Elo all read a partial sample",
-        "event": "UFC Fight Night: Salkilld vs. Saint Denis",
-        "event_date": "2027-02-06",
-        "fighter": "Meng Bo",
-        "last_fight_date": "2026-05-29",
-        "severity": "history"
-      },
-      {
-        "detail": "0 of 11 bouts in fight_history (0%) -- layoff, form and Elo all read a partial sample",
-        "event": "UFC Fight Night: Salkilld vs. Saint Denis",
-        "event_date": "2027-02-06",
-        "fighter": "Rabindra Dhant",
-        "last_fight_date": "2026-05-28",
-        "severity": "history"
-      },
-      {
-        "detail": "0 of 15 bouts in fight_history (0%) -- layoff, form and Elo all read a partial sample",
-        "event": "UFC Fight Night: Salkilld vs. Saint Denis",
-        "event_date": "2027-02-06",
-        "fighter": "Ryo Tajima",
-        "last_fight_date": "2026-08-28",
-        "severity": "history"
-      },
-      {
-        "detail": "7 of 18 bouts in fight_history (39%) -- layoff, form and Elo all read a partial sample",
-        "event": "UFC Fight Night: Salkilld vs. Saint Denis",
-        "event_date": "2027-02-06",
-        "fighter": "Sam Patterson",
-        "last_fight_date": "2026-07-25",
-        "severity": "history"
-      },
-      {
-        "detail": "0 of 9 bouts in fight_history (0%) -- layoff, form and Elo all read a partial sample",
-        "event": "UFC Fight Night: Salkilld vs. Saint Denis",
-        "event_date": "2027-02-06",
-        "fighter": "Takaya Suzuki",
-        "last_fight_date": "2026-05-29",
-        "severity": "history"
-      },
-      {
-        "detail": "2 of 16 bouts in fight_history (12%) -- layoff, form and Elo all read a partial sample",
-        "event": "UFC Fight Night: Pyfer vs. Nickal",
-        "event_date": "2027-02-13",
-        "fighter": "Carlos Vera",
-        "last_fight_date": "2025-03-15",
-        "severity": "history"
-      },
-      {
-        "detail": "1 of 20 bouts in fight_history (5%) -- layoff, form and Elo all read a partial sample",
-        "event": "UFC Fight Night: Pyfer vs. Nickal",
-        "event_date": "2027-02-13",
-        "fighter": "Cezary Oleksiejczuk",
-        "last_fight_date": "2025-12-14",
-        "severity": "history"
-      },
-      {
-        "detail": "1 of 16 bouts in fight_history (6%) -- layoff, form and Elo all read a partial sample",
-        "event": "UFC Fight Night: Pyfer vs. Nickal",
-        "event_date": "2027-02-13",
-        "fighter": "Jovan Leka",
-        "last_fight_date": "2026-08-01",
-        "severity": "history"
-      },
-      {
-        "detail": "2 of 16 bouts in fight_history (12%) -- layoff, form and Elo all read a partial sample",
-        "event": "UFC Fight Night: Pyfer vs. Nickal",
-        "event_date": "2027-02-13",
-        "fighter": "Manolo Zecchini",
-        "last_fight_date": "2026-04-04",
-        "severity": "history"
-      },
-      {
-        "detail": "4 of 11 bouts in fight_history (36%) -- layoff, form and Elo all read a partial sample",
-        "event": "UFC Fight Night: Pyfer vs. Nickal",
-        "event_date": "2027-02-13",
-        "fighter": "Ryan Loder",
-        "last_fight_date": "2025-11-22",
-        "severity": "history"
-      },
-      {
-        "detail": "0 of 8 bouts in fight_history (0%) -- layoff, form and Elo all read a partial sample",
-        "event": "UFC Fight Night: Pyfer vs. Nickal",
-        "event_date": "2027-02-13",
-        "fighter": "Taner Trembley",
-        "last_fight_date": "2026-08-18",
-        "severity": "history"
-      },
-      {
-        "detail": "22 of 52 bouts in fight_history (42%) -- layoff, form and Elo all read a partial sample",
-        "event": "UFC 337: Strickland vs. Imavov 2",
-        "event_date": "2027-02-20",
-        "fighter": "Jorge Masvidal",
-        "last_fight_date": "2023-04-09",
-        "severity": "history"
-      },
-      {
-        "detail": "11 of 21 bouts in fight_history (52%) -- layoff, form and Elo all read a partial sample",
-        "event": "UFC 337: Strickland vs. Imavov 2",
-        "event_date": "2027-02-20",
-        "fighter": "Nassourdine Imavov",
-        "last_fight_date": "2025-09-06",
-        "severity": "history"
-      },
-      {
-        "detail": "last fight 2025-08-09 (1.3y) is the newest of only 4 bouts we hold -- the real one may be far more recent",
-        "event": "UFC Fight Night: Rodriguez vs. Garcia",
-        "event_date": "2027-01-16",
-        "fighter": "Toshiomi Kazama",
-        "severity": "layoff"
-      },
-      {
-        "detail": "last fight 2025-10-01 (1.2y) is the newest of only 0 bouts we hold -- the real one may be far more recent",
-        "event": "UFC Fight Night: Brady vs. Bonfim",
-        "event_date": "2027-01-23",
-        "fighter": "Christopher Alvidrez",
-        "severity": "layoff"
-      },
-      {
-        "detail": "last fight 2025-09-27 (1.2y) is the newest of only 3 bouts we hold -- the real one may be far more recent",
-        "event": "UFC Fight Night: Brady vs. Bonfim",
-        "event_date": "2027-01-23",
-        "fighter": "Ramon Taveras",
-        "severity": "layoff"
-      },
-      {
-        "detail": "last fight 2025-08-20 (1.3y) is the newest of only 0 bouts we hold -- the real one may be far more recent",
-        "event": "UFC 336: Van vs. Kape",
-        "event_date": "2027-01-30",
-        "fighter": "Louis Lee Scott",
-        "severity": "layoff"
-      },
-      {
-        "detail": "last fight 2025-11-15 (1.1y) is the newest of only 7 bouts we hold -- the real one may be far more recent",
-        "event": "UFC 336: Van vs. Kape",
-        "event_date": "2027-01-30",
-        "fighter": "Michael Morales",
-        "severity": "layoff"
-      },
-      {
-        "detail": "last fight 2025-05-03 (1.6y) is the newest of only 3 bouts we hold -- the real one may be far more recent",
-        "event": "UFC 336: Van vs. Kape",
-        "event_date": "2027-01-30",
-        "fighter": "Serhiy Sidey",
-        "severity": "layoff"
-      },
-      {
-        "detail": "last fight 2025-12-06 (1.0y) is the newest of only 6 bouts we hold -- the real one may be far more recent",
-        "event": "UFC Fight Night: Salkilld vs. Saint Denis",
-        "event_date": "2027-02-06",
-        "fighter": "Bogdan Guskov",
-        "severity": "layoff"
-      },
-      {
-        "detail": "last fight 2025-08-12 (1.3y) is the newest of only 0 bouts we hold -- the real one may be far more recent",
-        "event": "UFC Fight Night: Salkilld vs. Saint Denis",
-        "event_date": "2027-02-06",
-        "fighter": "George Mangos",
-        "severity": "layoff"
-      },
-      {
-        "detail": "last fight 2024-05-19 (2.6y) is the newest of only 1 bout we hold -- the real one may be far more recent",
-        "event": "UFC Fight Night: Salkilld vs. Saint Denis",
-        "event_date": "2027-02-06",
-        "fighter": "Jiniushiyue",
-        "severity": "layoff"
-      },
-      {
-        "detail": "last fight 2025-03-15 (1.7y) is the newest of only 6 bouts we hold -- the real one may be far more recent",
-        "event": "UFC Fight Night: Salkilld vs. Saint Denis",
-        "event_date": "2027-02-06",
-        "fighter": "Josiane Nunes",
-        "severity": "layoff"
-      },
-      {
-        "detail": "last fight 2025-03-15 (1.7y) is the newest of only 2 bouts we hold -- the real one may be far more recent",
-        "event": "UFC Fight Night: Pyfer vs. Nickal",
-        "event_date": "2027-02-13",
-        "fighter": "Carlos Vera",
-        "severity": "layoff"
-      },
-      {
-        "detail": "last fight 2025-11-22 (1.1y) is the newest of only 4 bouts we hold -- the real one may be far more recent",
-        "event": "UFC Fight Night: Pyfer vs. Nickal",
-        "event_date": "2027-02-13",
-        "fighter": "Ryan Loder",
-        "severity": "layoff"
-      },
-      {
-        "detail": "last fight 2023-04-09 (3.7y) is the newest of only 22 bouts we hold -- the real one may be far more recent",
-        "event": "UFC 337: Strickland vs. Imavov 2",
-        "event_date": "2027-02-20",
-        "fighter": "Jorge Masvidal",
-        "severity": "layoff"
-      },
-      {
-        "detail": "last fight 2025-09-06 (1.3y) is the newest of only 11 bouts we hold -- the real one may be far more recent",
-        "event": "UFC 337: Strickland vs. Imavov 2",
-        "event_date": "2027-02-20",
-        "fighter": "Nassourdine Imavov",
-        "severity": "layoff"
-      }
-    ]
+    "findings": []
   },
   "duplicate_identities": {
     "count": 1,
@@ -570,8 +77,8 @@
     }
   },
   "odds_api": {
-    "cache_age_hours": 0.68,
-    "checked_at": "2026-12-13T22:20:14+00:00",
+    "cache_age_hours": 1.26,
+    "checked_at": "2026-12-13T22:55:31+00:00",
     "detail": "served from cache, quota untouched",
     "max_serve_hours": 24.0,
     "ok": true
@@ -860,7 +367,7 @@
         "selectivity": 0.0625
       }
     ],
-    "checked_at": "2026-12-13T22:22:44+00:00",
+    "checked_at": "2026-12-13T22:57:08+00:00",
     "equivalent_floor": 0.705,
     "floor_in_force": 0.78,
     "gap_move": -0.0187,
@@ -877,58 +384,58 @@
   "steps": {
     "backfill_fight_stats": {
       "consecutive_failures": 0,
-      "duration_s": 67.7,
+      "duration_s": 59.7,
       "error": null,
       "exit_code": 0,
       "in_flight": false,
       "killed_previous_run": false,
-      "last_ok": "2026-12-13T22:19:15+00:00",
+      "last_ok": "2026-12-13T22:54:42+00:00",
       "ok": true,
-      "ran_at": "2026-12-13T22:19:15+00:00"
+      "ran_at": "2026-12-13T22:54:42+00:00"
     },
     "backfill_history": {
       "consecutive_failures": 0,
-      "duration_s": 80.7,
+      "duration_s": 69.3,
       "error": null,
       "exit_code": 0,
       "in_flight": false,
       "killed_previous_run": false,
-      "last_ok": "2026-12-13T22:18:07+00:00",
+      "last_ok": "2026-12-13T22:53:42+00:00",
       "ok": true,
-      "ran_at": "2026-12-13T22:18:07+00:00"
+      "ran_at": "2026-12-13T22:53:42+00:00"
     },
     "card_data_coverage": {
-      "consecutive_failures": 0,
-      "duration_s": 0.5,
-      "error": null,
-      "exit_code": 0,
-      "in_flight": false,
-      "killed_previous_run": false,
-      "last_ok": "2026-12-13T22:16:43+00:00",
-      "ok": true,
-      "ran_at": "2026-12-13T22:16:43+00:00"
-    },
-    "duplicate_identities": {
       "consecutive_failures": 0,
       "duration_s": 0.4,
       "error": null,
       "exit_code": 0,
       "in_flight": false,
       "killed_previous_run": false,
-      "last_ok": "2026-12-13T22:19:16+00:00",
+      "last_ok": "2026-12-13T22:52:30+00:00",
       "ok": true,
-      "ran_at": "2026-12-13T22:19:16+00:00"
+      "ran_at": "2026-12-13T22:52:30+00:00"
     },
-    "grade_prop_prices": {
+    "duplicate_identities": {
       "consecutive_failures": 0,
-      "duration_s": 3.0,
+      "duration_s": 0.3,
       "error": null,
       "exit_code": 0,
       "in_flight": false,
       "killed_previous_run": false,
-      "last_ok": "2026-12-13T22:16:47+00:00",
+      "last_ok": "2026-12-13T22:54:42+00:00",
       "ok": true,
-      "ran_at": "2026-12-13T22:16:47+00:00"
+      "ran_at": "2026-12-13T22:54:42+00:00"
+    },
+    "grade_prop_prices": {
+      "consecutive_failures": 0,
+      "duration_s": 1.9,
+      "error": null,
+      "exit_code": 0,
+      "in_flight": false,
+      "killed_previous_run": false,
+      "last_ok": "2026-12-13T22:52:33+00:00",
+      "ok": true,
+      "ran_at": "2026-12-13T22:52:33+00:00"
     },
     "landing": {
       "consecutive_failures": 0,
@@ -936,19 +443,19 @@
       "exit_code": 0,
       "in_flight": false,
       "killed_previous_run": false,
-      "last_ok": "2026-12-13T22:21:02+00:00",
+      "last_ok": "2026-12-13T22:56:01+00:00",
       "ok": true
     },
     "merge_results": {
       "consecutive_failures": 0,
-      "duration_s": 0.9,
+      "duration_s": 0.6,
       "error": null,
       "exit_code": 0,
       "in_flight": false,
       "killed_previous_run": false,
-      "last_ok": "2026-12-13T22:16:43+00:00",
+      "last_ok": "2026-12-13T22:52:31+00:00",
       "ok": true,
-      "ran_at": "2026-12-13T22:16:43+00:00"
+      "ran_at": "2026-12-13T22:52:31+00:00"
     },
     "orphaned_event_rows": {
       "consecutive_failures": 0,
@@ -957,20 +464,20 @@
       "exit_code": 0,
       "in_flight": false,
       "killed_previous_run": false,
-      "last_ok": "2026-12-13T22:22:44+00:00",
+      "last_ok": "2026-12-13T22:57:09+00:00",
       "ok": true,
-      "ran_at": "2026-12-13T22:22:44+00:00"
+      "ran_at": "2026-12-13T22:57:09+00:00"
     },
     "scale_drift": {
       "consecutive_failures": 0,
-      "duration_s": 0.4,
+      "duration_s": 0.3,
       "error": null,
       "exit_code": 0,
       "in_flight": false,
       "killed_previous_run": false,
-      "last_ok": "2026-12-13T22:22:44+00:00",
+      "last_ok": "2026-12-13T22:57:09+00:00",
       "ok": true,
-      "ran_at": "2026-12-13T22:22:44+00:00"
+      "ran_at": "2026-12-13T22:57:09+00:00"
     }
   },
   "tracked_moneyline": {
