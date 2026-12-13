@@ -12934,6 +12934,37 @@
           return;
         }
 
+        // THE TARGET HAS PASSED AND NOTHING ABOVE CLAIMED THE CARD.
+        //
+        // Every branch above is a positive assertion -- a fight is live, one
+        // just concluded, the card is over, the event was yesterday. None of
+        // them fires when the clock is past first bell but the page cannot
+        // say what is happening: an empty schedule with no confirmed result
+        // yet, or every remaining fight flagged results_pending (which the
+        // live/next loop skips by design), on a build still stamped
+        // daysSinceEvent 0.
+        //
+        // Without a floor here the boxes rendered diff < 0 directly. They are
+        // per-digit scroll columns, so the minus landed in the TENS slot of
+        // each unit and the banner read "-8 : -1 : -5" -- JS % keeps the sign
+        // of the dividend, so all three units go negative together. Observed
+        // in production eight hours after a main event had already been
+        // decided.
+        //
+        // Clamped rather than hidden, with the honest label: first bell has
+        // passed, so the card is underway even when this page cannot name the
+        // fight. daysSinceEvent >= 1 takes over the next day and
+        // CARD LIKELY CONCLUDED takes over once the last estimate passes.
+        if (diff <= 0) {
+          boxes.style.display = 'none';
+          compact.hidden = true;
+          liveHeader.style.display = 'flex';
+          liveMacroText.textContent = 'CARD UNDERWAY';
+          liveMicro.textContent = 'Results appear here as each fight is confirmed.';
+          clearLiveRow();
+          return;
+        }
+
         compact.hidden = true;
         boxes.style.display = 'flex';
         // No days unit: this branch only runs inside 24 hours, so it could

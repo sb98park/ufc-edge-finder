@@ -1386,6 +1386,34 @@ def _fetch_espn_full_card(event_name: str, event_date: str) -> list[dict]:
     return _sort_into_billing_order(rows[::-1])
 
 
+def _fetch_calendar(dates: str | None = None) -> list[dict]:
+    """
+    One ESPN scoreboard calendar, optionally scoped to a year.
+
+    THE BARE CALL IS NOT "THE FULL YEAR", which is what this used to
+    assume. With no `dates` the scoreboard answers for the CURRENT season
+    and its calendar stops at the last event of it -- so the further into
+    December you are, the less of the future it describes, until in the
+    last weeks it lists nothing ahead at all. Observed live: on
+    2026-12-13 the bare calendar's final entry was UFC 335 that same day,
+    while `?dates=2027` returned eight already-announced cards through
+    March. Same API, same shape, same inferred card positions; the only
+    difference is the scope.
+
+    Returns [] rather than raising -- a supplementary year failing is not
+    a reason to lose the events we did get.
+    """
+    url = ESPN_SCOREBOARD_URL + (f"?dates={dates}" if dates else "")
+    try:
+        resp = requests.get(url, headers=BASE_HEADERS, timeout=REQUEST_TIMEOUT)
+        resp.raise_for_status()
+        leagues = resp.json().get("leagues", [])
+        return leagues[0].get("calendar", []) if leagues else []
+    except (requests.RequestException, ValueError, IndexError, AttributeError) as e:
+        print(f"[card_discovery] calendar fetch failed for dates={dates or 'current'}: {e}")
+        return []
+
+
 def discover_and_append_new_cards(future_cards_path: str = "data/future_cards.csv",
                                    current_event_name: str | None = None,
                                    days_ahead: int = 120) -> int:
@@ -1412,22 +1440,44 @@ def discover_and_append_new_cards(future_cards_path: str = "data/future_cards.cs
     if current_event_name:
         known_event_names.add(current_event_name)
 
-    try:
-        resp = requests.get(ESPN_SCOREBOARD_URL, headers=BASE_HEADERS, timeout=REQUEST_TIMEOUT)
-        resp.raise_for_status()
-        data = resp.json()
-    except (requests.RequestException, ValueError) as e:
-        print(f"[card_discovery] could not fetch ESPN calendar: {e}")
-        return 0
-
-    leagues = data.get("leagues", [])
-    calendar = leagues[0].get("calendar", []) if leagues else []
-    if not calendar:
-        print("[card_discovery] ESPN calendar was empty or unavailable this run")
-        return 0
+    # Current season first, through the same seam as the supplementary
+    # years below -- one place that knows how to read a calendar, so a test
+    # can stub one function and drive the whole discovery path.
+    calendar = _fetch_calendar()
 
     today = dt.datetime.now(dt.timezone.utc).date()
     cutoff = today + dt.timedelta(days=days_ahead)
+
+    # EVERY YEAR THE WINDOW TOUCHES, not just this one. The bare response
+    # above is the current season only, so from roughly mid-December the
+    # window runs months past anything it can describe and discovery had
+    # nothing to add -- which is how the forward-looking sections ended up
+    # with none of the six already-announced early-2027 cards.
+    #
+    # Added rather than substituted: the current-season response is still
+    # the one that carries the in-progress card, and a year-scoped call is
+    # not guaranteed to repeat it.
+    for _year in range(today.year + 1, cutoff.year + 1):
+        _extra = _fetch_calendar(str(_year))
+        if _extra:
+            calendar = calendar + _extra
+            print(f"[card_discovery] calendar: +{len(_extra)} entries for {_year}")
+
+    # Same event from two scopes is the same event. Keyed on the pair the
+    # loops below read, so a duplicate can never be processed twice.
+    _seen_cal: set = set()
+    _merged = []
+    for _entry in calendar:
+        _k = (_entry.get("label"), (_entry.get("startDate") or "")[:10])
+        if _k in _seen_cal:
+            continue
+        _seen_cal.add(_k)
+        _merged.append(_entry)
+    calendar = _merged
+
+    if not calendar:
+        print("[card_discovery] ESPN calendar was empty or unavailable this run")
+        return 0
 
     existing_dates_to_names: dict = {}
     if "event_name" in existing.columns and "event_date" in existing.columns:

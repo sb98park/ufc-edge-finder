@@ -604,6 +604,36 @@ def main(tier: str = "member", output_path: str | None = None):
     events.sort(key=lambda e: e["event_date"])
     future_events.sort(key=lambda e: e["event_date"])
 
+    # A CARD THAT HAS ALREADY RUN IS NOT FORWARD-LOOKING. Nothing prunes
+    # future_cards.csv once a card happens -- promotion copies the card into
+    # fight_cards.csv and leaves the original rows behind -- so the file
+    # accumulates concluded events. That was invisible while discovery kept
+    # adding genuinely future ones: the stale rows sat harmlessly at the top
+    # of a list whose live entries came after them.
+    #
+    # It stops being invisible the moment discovery has nothing to add. ESPN's
+    # scoreboard calendar only publishes a few weeks out, so after the last
+    # listed card there is a stretch with no future events at all -- and then
+    # EVERY row in the file is a past one. Coming Up filled with concluded
+    # cards, and because _soonest() takes min(event_date) with no floor, "next
+    # event" became the OLDEST stale row: a card from five weeks ago presented
+    # as the one coming up.
+    #
+    # Filtered here rather than in _soonest(), which is also called with
+    # `events` -- the current card is legitimately dated in the past (it is
+    # held through Sunday by design, see CLAUDE.md section 5) and a past-date
+    # floor inside that helper would discard it.
+    #
+    # Strictly BEFORE today, in ET: event dates are ET calendar dates, and a
+    # card happening later today has not run yet.
+    _today_et = dt.datetime.now(_ET_ZONE).date().isoformat()
+    _stale_future = [e for e in future_events if str(e["event_date"]) < _today_et]
+    if _stale_future:
+        future_events = [e for e in future_events if str(e["event_date"]) >= _today_et]
+        print(f"[future_events] dropped {len(_stale_future)} concluded card(s) from the "
+              f"forward-looking sections: "
+              + ", ".join(f"{e['event_name']} ({e['event_date']})" for e in _stale_future))
+
     # CANCELLED FIGHTS ARE NOT VALUE. `cancelled` was checked in exactly two
     # places in the template and nowhere here, so a void bout kept feeding
     # Standout Props, Favorite Picks and Parlays -- every one of which is a
