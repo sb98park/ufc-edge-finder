@@ -1068,11 +1068,49 @@ def _clv_result(pick_odds, closing_odds,
 # why the number was fixed before the data arrived (35 picks at the time).
 PREREGISTERED_MEDIUM_N = 75
 
+# THE TEST HAS BEEN RESOLVED. Set to the date it was resolved; non-empty
+# silences the "PRE-REGISTERED TEST DUE" line below, which otherwise prints on
+# every build forever once the threshold is passed.
+#
+# Resolved 2026-12-14 at n = 115. Row 3 of the outcome table fired -- ROI at or
+# below -5% on BOTH of the figures the test commits to reporting:
+#
+#     cohort                                 n    units     ROI    win
+#     2U, graded from 2026-08-25 (primary)  80   -14.25   -8.9%  57.5%
+#     full history (companion)             115   -21.26   -8.0%  57.8%
+#
+# Row 4's extra condition did NOT fire: it needs the 60-70% calibration gap to
+# still be worse than -10pp and it is -6.7pp over n=88. The 60-65% window the
+# original note blamed for "the whole of Medium's loss" has largely reverted,
+# -12.6pp at n=14 to -2.8pp at n=47. So the tier underperforms, but not for the
+# reason that was hypothesised, and the model is NOT re-fit -- see the decision
+# file for the sub-bands that are deliberately not being treated as findings.
+PREREGISTERED_MEDIUM_RESOLVED = "2026-12-14"
+
+# The day Medium stopped being published as an actionable tier (row 3: "show
+# the pick, drop the stake"). It still grades at 1U so the tier's performance
+# stays measurable -- a tier priced at nothing is a tier nobody can ever check
+# again -- but the card marks it as unstaked rather than presenting it as a
+# conviction call. Read by the template; keep it in step with the cutover in
+# STAKE_SCHEDULE below.
+#
+# Worth knowing before reading this as a bigger change than it is: the plays
+# ledger -- the real money -- has backed only Lock of the Week and High
+# Confidence since the changeover, so no stake on Medium was ever actually
+# placed. What row 3 removes is the tier-size figure and the presentation, not
+# a wager.
+MEDIUM_UNSTAKED_FROM = "2026-12-15"
+
 STAKE_SCHEDULE = (
     # Newest first. `effective_from` is compared against the date the fight
     # RESOLVED (fight_results.date_added), so a pick published before a
     # cutover but graded after it takes the new stake -- acceptable because
     # cutovers are always set between cards, never mid-card.
+    #
+    # 2026-12-15 sits between cards by construction: the last result graded
+    # 2026-12-13 (UFC 335) and the next card is 2027-01-23, so no pick can be
+    # caught straddling it.
+    ("2026-12-15", {"High Confidence": 5.0, "Medium Confidence": 1.0, "Low Confidence": 1.0}),
     ("2026-08-25", {"High Confidence": 5.0, "Medium Confidence": 2.0, "Low Confidence": 1.0}),
     ("",           {"High Confidence": 5.0, "Medium Confidence": 3.0, "Low Confidence": 1.0}),
 )
@@ -1704,7 +1742,8 @@ def compute_track_record(results_csv_path: str = "data/fight_results.csv",
         # remembered on the cards where it says what you wanted to hear, so
         # the threshold is watched here instead of by a human.
         _med = by_tier.get("Medium Confidence")
-        if _med and _med["count"] >= PREREGISTERED_MEDIUM_N:
+        if (_med and not PREREGISTERED_MEDIUM_RESOLVED
+                and _med["count"] >= PREREGISTERED_MEDIUM_N):
             _staked = sum(m["unit_size"] for m in units_eligible
                           if m["confidence_label"] == "Medium Confidence"
                           and not m["is_lock_of_week"] and m["unit_size"] is not None)

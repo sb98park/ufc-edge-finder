@@ -104,6 +104,7 @@ from src.track_record import (
     load_logged_predictions_by_key, _pair_key,
     LOCK_OF_WEEK_MAX, LOCK_OF_WEEK_MIN_PROB,
     UNITS_BY_CONFIDENCE, LOCK_OF_WEEK_UNITS,
+    MEDIUM_UNSTAKED_FROM,
 )
 from src.schedule import build_fight_schedule, apply_live_corrections, promote_card_if_stale
 from src.results_fetcher import fetch_and_log_new_results, fetch_espn_live_fight_key
@@ -1943,11 +1944,35 @@ def main(tier: str = "member", output_path: str | None = None):
     # units table. Read off STAKE_SCHEDULE rather than typed, so the date and
     # the stakes can never drift apart.
     _eff = next((d for d, _ in STAKE_SCHEDULE if d), "")
-    try:
-        env.globals["stake_change_date"] = dt.datetime.strptime(
-            _eff, "%Y-%m-%d").strftime("%b %-d")
-    except ValueError:
-        env.globals["stake_change_date"] = _eff
+
+    def _pretty_day(iso: str) -> str:
+        try:
+            return dt.datetime.strptime(iso, "%Y-%m-%d").strftime("%b %-d")
+        except ValueError:
+            return iso
+
+    env.globals["stake_change_date"] = _pretty_day(_eff)
+    # WHEN EACH OLD STAKE STOPPED APPLYING, per tier. The note under the units
+    # table used to date every retired stake to `stake_change_date`, which is
+    # only ever the NEWEST cutover. That was correct while there had been
+    # exactly one; with two it claimed Medium's 3U history ran until the second
+    # cutover, overstating by four months and ~45 picks.
+    #
+    # STAKE_SCHEDULE is newest-first, so an entry's stake ran until the
+    # effective_from of the entry BEFORE it in the tuple. Keys are '%g' strings
+    # because the template looks them up with a float off unit_sizes and "3.0"
+    # would not match 3 -- see templates/site.html .units-tier-note.
+    _stake_ended: dict[str, dict[str, str]] = {}
+    for _i in range(len(STAKE_SCHEDULE) - 1, 0, -1):
+        _ended_on = _pretty_day(STAKE_SCHEDULE[_i - 1][0])
+        for _tier, _stake in STAKE_SCHEDULE[_i][1].items():
+            _stake_ended.setdefault(_tier, {})["%g" % _stake] = _ended_on
+    env.globals["stake_ended"] = _stake_ended
+    # Row 3 of decisions/2026-08-23-medium-confidence-stake.md: Medium is shown
+    # but no longer presented as a staked tier. The template reads this rather
+    # than hardcoding "Medium", so the marker follows the decision if another
+    # tier is ever retired the same way.
+    env.globals["unstaked_tiers"] = {"Medium Confidence": _pretty_day(MEDIUM_UNSTAKED_FROM)}
     env.globals["lock_units"] = LOCK_OF_WEEK_UNITS
     env.filters["american"] = format_american_odds
     # THE PRICE A SETTLED SLIP ACTUALLY PAID, from the decimal the units

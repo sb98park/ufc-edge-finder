@@ -112,3 +112,96 @@ threshold is reached, so this does not depend on anyone remembering.
   −7.01U into +2.82U on the same data. That is fitting to n = 14.
 - **The Medium-vs-market-underdog rule** (3/11, model said 65.4%, market implied 34.9%).
   The most interesting pattern in the data and the least supported. Revisit at n ≥ 30.
+
+---
+
+# Outcome — resolved 2026-12-14 at n = 115
+
+**Row 3 fired. Medium goes to the 1U floor effective 2026-12-15 and stops being
+published as an actionable tier.**
+
+## The two figures the test commits to
+
+| cohort | n | units | staked | ROI | win rate |
+|---|---|---|---|---|---|
+| **2U, graded from 2026-08-25** (the primary measure) | **80** | **−14.25** | 160.0U | **−8.9%** | 57.5% |
+| 3U, pre-decision (the original observation, for reference) | 35 | −7.01 | 105.0U | −6.7% | 57.1% |
+| Full history (the companion figure) | 115 | −21.26 | 265.0U | −8.0% | 57.8% |
+
+Both the primary and the companion are past `ROI ≤ −5%`, so the two cannot be
+played off against each other. Splitting the record by the stake each pick was
+graded at reproduces the 3U row of the original table exactly — −7.01U, −6.7%,
+20/35 — which is the check that the split is the right one and not a
+reconstruction.
+
+**Row 4 did not fire.** It needs the 60–70% calibration gap to still be worse
+than −10pp. Over all 276 graded picks that band is n = 88, model 64.6%, actual
+58.0%, **gap −6.7pp**. So this is not being treated as a model defect and
+nothing is re-fit.
+
+## Why this is now a finding where n = 35 was not
+
+The 2026-08-23 note was explicit that −7.01U at n = 35 was inside ordinary
+variance. At n = 115 it is not, by the same test:
+
+- P(≤ 67 wins in 115 | the model's own probabilities are correct) = **3.1%**.
+  On the 80-pick test cohort alone, 6.0%. The equivalent figure in August was
+  10.7%.
+- The win rate is **stable across both stake regimes** — 57.1% then 57.5%,
+  against a model-stated 66.4%. That is a level, not a swing.
+- It is **not one card.** Across the 15 cards in the 2U cohort Medium lost on
+  **11 of 15**, median −1.62U, worst −5.11U (Hooker vs. Parnasse, 2/5), best
+  +7.21U (UFC 333, 5/7). Excluding the single worst card it is still −9.14U
+  over 75 picks. This is the "4.2× worse than baseline" artefact from CLAUDE.md
+  §7 checked for and ruled out.
+
+## The hypothesis that did NOT survive
+
+The original note said "the whole of Medium's loss sits in" the 60–65% window,
+−12.6pp at n = 14. **It largely reverted: −2.8pp at n = 47.** The tier
+underperforms; the reason given for it in August was wrong.
+
+What is negative now is 65–70% at −11.1pp (n = 41, P = 9.1%) and a newly
+negative 70–75% at −11.1pp (n = 31, which was +3.0pp at n = 8). **Neither is
+being reported as a finding.** They are sub-bands picked out after the fact from
+seven comparisons, which is exactly the argmax/selection artefact §7 and the
+August note both warn about, and at P = 0.09 neither clears on its own terms
+either. Recorded here as something to watch, with no action attached.
+
+## What changed in the code
+
+- `STAKE_SCHEDULE` gains `("2026-12-15", {… "Medium Confidence": 1.0 …})`,
+  newest-first, **forward only**. 2026-12-15 sits between cards by
+  construction: the last result graded 2026-12-13 (UFC 335), the next card is
+  2027-01-23. `scripts/check_stake_schedule.py` passes unchanged — its frozen
+  cohort ends 2026-08-23, so no published figure moves.
+- Medium still grades at 1U rather than at nothing. A tier priced at zero is a
+  tier that can never be checked again, and row 2's `re-test at n = 125` logic
+  only means anything if measurement continues.
+- `MEDIUM_UNSTAKED_FROM` drives an explicit marker on every Medium pick on the
+  card — the pick and its probability are unchanged, the marker states that the
+  tier is not staked and why. The units caption says the same once, because
+  with Medium at the floor the ladder now reads "1U medium · 1U low", which
+  without an explanation looks like a typo rather than a decision.
+- `PREREGISTERED_MEDIUM_RESOLVED` closes the test, so the
+  `[track_record] PRE-REGISTERED TEST DUE` line stops printing on every build.
+
+## Worth stating plainly
+
+**No real money changes.** The plays ledger has backed only Lock of the Week and
+High Confidence since the changeover — all 16 rows — so no stake on a Medium
+pick was ever actually placed. What row 3 removes is the tier-size figure and
+the presentation of Medium as a call to back, not a wager. The pre-registered
+action is carried out in full regardless; this is context for how much it moves,
+not a reason to soften it.
+
+## One deviation from the pre-registration, recorded rather than hidden
+
+The test was due at n = 75 and was resolved at n = 115, so roughly eight cards
+of Medium picks landed between the threshold and the reading. Those 40 picks are
+included in every figure above. The threshold fired on schedule and printed on
+every build from n = 75 onward; the delay was in acting on it, not in measuring.
+It cuts against the pre-registration's intent — more data than was committed to,
+read at a moment of our choosing — and it is noted because the direction it
+could bias in is unknowable from here. The 75-pick cohort would have resolved to
+the same row: −12.81U on 150.0U staked, ROI −8.5%, 43/75.

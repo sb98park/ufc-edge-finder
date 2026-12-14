@@ -320,9 +320,13 @@ MIN_RECORD_FOR_HIGH_CONFIDENCE = 4
 # So the cap goes on MEDIUM, not on High Confidence. That was the intuitive
 # place to put it and the data says it would have been the wrong one.
 #
-# Real stakes ride on this: UNITS_BY_CONFIDENCE stakes Medium at 3 units
-# and Low at 1, so a band worth ~52-55% was being backed at triple a Low
-# Confidence pick.
+# Real stakes rode on this: at the time UNITS_BY_CONFIDENCE staked Medium at 3
+# units and Low at 1, so a band worth ~52-55% was being backed at triple a Low
+# Confidence pick. That multiple is gone -- Medium went 3U -> 2U on 2026-08-25
+# and to the 1U floor on 2026-12-15, when the pre-registered test in
+# decisions/2026-08-23-medium-confidence-stake.md resolved against the tier --
+# but the cap still belongs here: it is calibration, not staking, and the band
+# it protects is unchanged.
 DEBUT_MEDIUM_CEILING = 0.75
 
 
