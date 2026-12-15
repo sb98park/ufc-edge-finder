@@ -23,7 +23,15 @@ from datetime import datetime, timezone
 import pandas as pd
 
 from src.polymarket_source import fetch_polymarket_ufc_props
-from src.live_odds import fetch_mma_odds, to_upcoming_rows
+# ALL THREE AT MODULE LEVEL, and that is load-bearing rather than tidy.
+# to_book_moneyline_rows used to be imported inside get_live_props, and
+# because that import also rebound `fetch_mma_odds`, Python made the name
+# local to the WHOLE function -- so the Odds API fallback earlier in the
+# same function raised UnboundLocalError instead of calling it. Adding a
+# function-local `from src.live_odds import ...` here will silently do it
+# again; import what you need up here.
+from src.live_odds import (fetch_mma_odds, to_book_moneyline_rows,
+                           to_upcoming_rows)
 
 
 def _pair_key(row: dict) -> frozenset | None:
@@ -267,7 +275,6 @@ def get_live_props(known_fighters=None) -> tuple[pd.DataFrame, str]:
     oa_rows = []
     if os.environ.get("ODDS_API_KEY"):
         try:
-            from src.live_odds import fetch_mma_odds, to_book_moneyline_rows
             _oa_dates = _card_dates(known_fighters)[:1]
             if _oa_dates:
                 oa_rows = to_book_moneyline_rows(fetch_mma_odds(), dates=_oa_dates)

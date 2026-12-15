@@ -557,7 +557,17 @@ def main(tier: str = "member", output_path: str | None = None):
             edges_df = pd.DataFrame(edge_records)
 
         if edges_df.empty:
-            live_error = f"No usable live odds returned right now (source: {source})."
+            # TWO DIFFERENT FACTS, and the reader can act on the difference.
+            # "A source answered but nothing was bettable" is a thin market;
+            # "no source answered at all" is an outage on the feed side. The
+            # single message said the first while the second was true, and
+            # `source` is then the literal string "no source returned data",
+            # which read as a bug in our own labelling.
+            if upcoming_df is None or upcoming_df.empty:
+                live_error = ("Live odds haven't come back from any source for this "
+                              "update — everything else on the page is current.")
+            else:
+                live_error = f"No usable live odds returned right now (source: {source})."
     except Exception as exc:
         # NAME THE FAILURE HONESTLY. This block covers the fetch AND every
         # edge computation after it, and it used to report all of them as

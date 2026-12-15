@@ -1016,6 +1016,18 @@ def find_all_edges(
     fight_history_df: pd.DataFrame | None = None,
     weight_class_history_df: pd.DataFrame | None = None,
 ) -> pd.DataFrame:
+    # NO ODDS IS NOT A BUG, and it has to stop looking like one. When every
+    # source comes back empty, get_live_props returns a bare pd.DataFrame()
+    # with no columns at all -- so the first thing each market function does,
+    # `upcoming_df["market"]`, raises KeyError. generate_site's catch-all then
+    # reports that as "EDGE COMPUTATION FAILED (this is a bug, not the feed)"
+    # and the page says "Live odds are temporarily unavailable", which sent a
+    # real diagnosis at the code when the feed was the thing that was empty.
+    #
+    # Nothing to price means no edges. The caller already has a correct,
+    # quieter message for an empty result.
+    if upcoming_df is None or upcoming_df.empty or "market" not in upcoming_df.columns:
+        return pd.DataFrame()
     frames = [
         compute_moneyline_edges(upcoming_df, elo_ratings, fighters_df, fight_history_df),
         compute_method_edges(upcoming_df, fighters_df, elo_ratings, fight_history_df,
