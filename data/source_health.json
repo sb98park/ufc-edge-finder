@@ -1,22 +1,12 @@
 {
-  "at": "2026-12-19T21:51:29+00:00",
+  "at": "2026-12-19T22:25:22+00:00",
   "card_data_coverage": {
     "carded_fighters": 134,
-    "checked_at": "2026-12-19T21:46:37+00:00",
+    "checked_at": "2026-12-19T22:21:36+00:00",
     "counts": {
-      "history": 1,
       "physicals": 4
     },
-    "findings": [
-      {
-        "detail": "18 of 32 bouts in fight_history (56%) -- layoff, form and Elo all read a partial sample",
-        "event": "UFC Fight Night: Pyfer vs. Nickal",
-        "event_date": "2027-02-13",
-        "fighter": "Michal Oleksiejczuk",
-        "last_fight_date": "2026-06-27",
-        "severity": "history"
-      }
-    ]
+    "findings": []
   },
   "duplicate_identities": {
     "count": 1,
@@ -87,8 +77,8 @@
     }
   },
   "odds_api": {
-    "cache_age_hours": 1.19,
-    "checked_at": "2026-12-19T21:49:32+00:00",
+    "cache_age_hours": 1.75,
+    "checked_at": "2026-12-19T22:23:33+00:00",
     "detail": "served from cache, quota untouched",
     "max_serve_hours": 24.0,
     "ok": true
@@ -379,7 +369,7 @@
         "selectivity": 0.0625
       }
     ],
-    "checked_at": "2026-12-19T21:51:28+00:00",
+    "checked_at": "2026-12-19T22:25:21+00:00",
     "equivalent_floor": 0.705,
     "floor_in_force": 0.78,
     "gap_move": -0.0187,
@@ -396,25 +386,25 @@
   "steps": {
     "backfill_fight_stats": {
       "consecutive_failures": 0,
-      "duration_s": 65.4,
+      "duration_s": 0.4,
       "error": null,
       "exit_code": 0,
       "in_flight": false,
       "killed_previous_run": false,
-      "last_ok": "2026-12-19T21:48:39+00:00",
+      "last_ok": "2026-12-19T22:22:46+00:00",
       "ok": true,
-      "ran_at": "2026-12-19T21:48:39+00:00"
+      "ran_at": "2026-12-19T22:22:46+00:00"
     },
     "backfill_history": {
       "consecutive_failures": 0,
-      "duration_s": 53.2,
+      "duration_s": 66.9,
       "error": null,
       "exit_code": 0,
       "in_flight": false,
       "killed_previous_run": false,
-      "last_ok": "2026-12-19T21:47:34+00:00",
+      "last_ok": "2026-12-19T22:22:46+00:00",
       "ok": true,
-      "ran_at": "2026-12-19T21:47:34+00:00"
+      "ran_at": "2026-12-19T22:22:46+00:00"
     },
     "card_data_coverage": {
       "consecutive_failures": 0,
@@ -423,9 +413,9 @@
       "exit_code": 0,
       "in_flight": false,
       "killed_previous_run": false,
-      "last_ok": "2026-12-19T21:46:37+00:00",
+      "last_ok": "2026-12-19T22:21:36+00:00",
       "ok": true,
-      "ran_at": "2026-12-19T21:46:37+00:00"
+      "ran_at": "2026-12-19T22:21:36+00:00"
     },
     "duplicate_identities": {
       "consecutive_failures": 0,
@@ -434,20 +424,20 @@
       "exit_code": 0,
       "in_flight": false,
       "killed_previous_run": false,
-      "last_ok": "2026-12-19T21:48:40+00:00",
+      "last_ok": "2026-12-19T22:22:47+00:00",
       "ok": true,
-      "ran_at": "2026-12-19T21:48:40+00:00"
+      "ran_at": "2026-12-19T22:22:47+00:00"
     },
     "grade_prop_prices": {
       "consecutive_failures": 0,
-      "duration_s": 2.5,
+      "duration_s": 2.3,
       "error": null,
       "exit_code": 0,
       "in_flight": false,
       "killed_previous_run": false,
-      "last_ok": "2026-12-19T21:46:41+00:00",
+      "last_ok": "2026-12-19T22:21:39+00:00",
       "ok": true,
-      "ran_at": "2026-12-19T21:46:41+00:00"
+      "ran_at": "2026-12-19T22:21:39+00:00"
     },
     "landing": {
       "consecutive_failures": 0,
@@ -455,19 +445,19 @@
       "exit_code": 0,
       "in_flight": false,
       "killed_previous_run": false,
-      "last_ok": "2026-12-19T21:50:07+00:00",
+      "last_ok": "2026-12-19T22:24:05+00:00",
       "ok": true
     },
     "merge_results": {
       "consecutive_failures": 0,
-      "duration_s": 0.8,
+      "duration_s": 0.7,
       "error": null,
       "exit_code": 0,
       "in_flight": false,
       "killed_previous_run": false,
-      "last_ok": "2026-12-19T21:46:38+00:00",
+      "last_ok": "2026-12-19T22:21:37+00:00",
       "ok": true,
-      "ran_at": "2026-12-19T21:46:38+00:00"
+      "ran_at": "2026-12-19T22:21:37+00:00"
     },
     "orphaned_event_rows": {
       "consecutive_failures": 0,
@@ -476,9 +466,9 @@
       "exit_code": 0,
       "in_flight": false,
       "killed_previous_run": false,
-      "last_ok": "2026-12-19T21:51:28+00:00",
+      "last_ok": "2026-12-19T22:25:21+00:00",
       "ok": true,
-      "ran_at": "2026-12-19T21:51:28+00:00"
+      "ran_at": "2026-12-19T22:25:21+00:00"
     },
     "scale_drift": {
       "consecutive_failures": 0,
@@ -487,9 +477,9 @@
       "exit_code": 0,
       "in_flight": false,
       "killed_previous_run": false,
-      "last_ok": "2026-12-19T21:51:28+00:00",
+      "last_ok": "2026-12-19T22:25:21+00:00",
       "ok": true,
-      "ran_at": "2026-12-19T21:51:28+00:00"
+      "ran_at": "2026-12-19T22:25:21+00:00"
     }
   },
   "tracked_moneyline": {
