@@ -1,8 +1,8 @@
 {
-  "at": "2026-12-28T18:45:36+00:00",
+  "at": "2026-12-28T19:19:33+00:00",
   "card_data_coverage": {
     "carded_fighters": 138,
-    "checked_at": "2026-12-28T18:41:08+00:00",
+    "checked_at": "2026-12-28T19:15:54+00:00",
     "counts": {
       "physicals": 4
     },
@@ -31,20 +31,20 @@
   },
   "edges_two_way": {
     "best_book": {
-      "The Odds API": 22
+      "The Odds API": 86
     },
     "books_quoting": {
-      "1": 22
+      "1": 86
     },
-    "n": 22
+    "n": 86
   },
   "moneyline": {
     "best_book": {
-      "The Odds API": 22
+      "The Odds API": 86
     },
-    "n": 22,
+    "n": 86,
     "source": {
-      "The Odds API": 22
+      "The Odds API": 86
     }
   },
   "no_winner_bouts": {
@@ -77,26 +77,26 @@
     }
   },
   "odds_api": {
-    "cache_age_hours": 1.75,
-    "checked_at": "2026-12-28T18:42:58+00:00",
-    "detail": "served from cache, quota untouched",
+    "cache_age_hours": 0.0,
+    "checked_at": "2026-12-28T19:17:55+00:00",
+    "detail": "fetched 49 events, quota remaining 185",
     "max_serve_hours": 24.0,
     "ok": true
   },
   "overround": {
     "in_force": {
       "prop": 1.2,
-      "two_way": 1.0544
+      "two_way": 1.039
     },
     "measured": {
-      "two_way": 1.0544
+      "two_way": 1.039
     }
   },
   "parlay": {
     "bankroll": {
-      "detail": "no venue recorded on any leg",
+      "detail": "1 leg(s) priced only on a reference line, which is not a book you can bet at",
       "reason": "no bettable venue",
-      "reference_only_legs": 0
+      "reference_only_legs": 1
     },
     "bankroll/BetMGM": {
       "combinations_considered": 50,
@@ -369,7 +369,7 @@
         "selectivity": 0.0625
       }
     ],
-    "checked_at": "2026-12-28T18:45:34+00:00",
+    "checked_at": "2026-12-28T19:19:32+00:00",
     "equivalent_floor": 0.705,
     "floor_in_force": 0.78,
     "gap_move": -0.0187,
@@ -386,58 +386,58 @@
   "steps": {
     "backfill_fight_stats": {
       "consecutive_failures": 0,
-      "duration_s": 0.6,
+      "duration_s": 0.4,
       "error": null,
       "exit_code": 0,
       "in_flight": false,
       "killed_previous_run": false,
-      "last_ok": "2026-12-28T18:42:16+00:00",
+      "last_ok": "2026-12-28T19:17:07+00:00",
       "ok": true,
-      "ran_at": "2026-12-28T18:42:16+00:00"
+      "ran_at": "2026-12-28T19:17:07+00:00"
     },
     "backfill_history": {
       "consecutive_failures": 0,
-      "duration_s": 63.8,
+      "duration_s": 69.4,
       "error": null,
       "exit_code": 0,
       "in_flight": false,
       "killed_previous_run": false,
-      "last_ok": "2026-12-28T18:42:16+00:00",
+      "last_ok": "2026-12-28T19:17:06+00:00",
       "ok": true,
-      "ran_at": "2026-12-28T18:42:16+00:00"
+      "ran_at": "2026-12-28T19:17:06+00:00"
     },
     "card_data_coverage": {
       "consecutive_failures": 0,
-      "duration_s": 0.5,
+      "duration_s": 0.3,
       "error": null,
       "exit_code": 0,
       "in_flight": false,
       "killed_previous_run": false,
-      "last_ok": "2026-12-28T18:41:08+00:00",
+      "last_ok": "2026-12-28T19:15:54+00:00",
       "ok": true,
-      "ran_at": "2026-12-28T18:41:08+00:00"
+      "ran_at": "2026-12-28T19:15:54+00:00"
     },
     "duplicate_identities": {
       "consecutive_failures": 0,
-      "duration_s": 0.5,
+      "duration_s": 0.3,
       "error": null,
       "exit_code": 0,
       "in_flight": false,
       "killed_previous_run": false,
-      "last_ok": "2026-12-28T18:42:17+00:00",
+      "last_ok": "2026-12-28T19:17:07+00:00",
       "ok": true,
-      "ran_at": "2026-12-28T18:42:17+00:00"
+      "ran_at": "2026-12-28T19:17:07+00:00"
     },
     "grade_prop_prices": {
       "consecutive_failures": 0,
-      "duration_s": 3.2,
+      "duration_s": 2.0,
       "error": null,
       "exit_code": 0,
       "in_flight": false,
       "killed_previous_run": false,
-      "last_ok": "2026-12-28T18:41:12+00:00",
+      "last_ok": "2026-12-28T19:15:57+00:00",
       "ok": true,
-      "ran_at": "2026-12-28T18:41:12+00:00"
+      "ran_at": "2026-12-28T19:15:57+00:00"
     },
     "landing": {
       "consecutive_failures": 0,
@@ -445,50 +445,50 @@
       "exit_code": 0,
       "in_flight": false,
       "killed_previous_run": false,
-      "last_ok": "2026-12-28T18:43:42+00:00",
+      "last_ok": "2026-12-28T19:18:24+00:00",
       "ok": true
     },
     "merge_results": {
       "consecutive_failures": 0,
-      "duration_s": 1.0,
+      "duration_s": 0.6,
       "error": null,
       "exit_code": 0,
       "in_flight": false,
       "killed_previous_run": false,
-      "last_ok": "2026-12-28T18:41:09+00:00",
+      "last_ok": "2026-12-28T19:15:55+00:00",
       "ok": true,
-      "ran_at": "2026-12-28T18:41:09+00:00"
+      "ran_at": "2026-12-28T19:15:55+00:00"
     },
     "orphaned_event_rows": {
       "consecutive_failures": 0,
-      "duration_s": 0.4,
+      "duration_s": 0.2,
       "error": null,
       "exit_code": 0,
       "in_flight": false,
       "killed_previous_run": false,
-      "last_ok": "2026-12-28T18:45:35+00:00",
+      "last_ok": "2026-12-28T19:19:33+00:00",
       "ok": true,
-      "ran_at": "2026-12-28T18:45:35+00:00"
+      "ran_at": "2026-12-28T19:19:33+00:00"
     },
     "scale_drift": {
       "consecutive_failures": 0,
-      "duration_s": 0.4,
+      "duration_s": 0.2,
       "error": null,
       "exit_code": 0,
       "in_flight": false,
       "killed_previous_run": false,
-      "last_ok": "2026-12-28T18:45:34+00:00",
+      "last_ok": "2026-12-28T19:19:32+00:00",
       "ok": true,
-      "ran_at": "2026-12-28T18:45:34+00:00"
+      "ran_at": "2026-12-28T19:19:32+00:00"
     }
   },
   "tracked_moneyline": {
     "best_book": {
-      "Polymarket": 2
+      "The Odds API": 2
     },
     "n": 2,
     "source": {
-      "Polymarket": 2
+      "The Odds API": 2
     }
   }
 }
